@@ -65,6 +65,15 @@ public class KaijuGrowth : MonoBehaviour
         }
     }
 
+    public void ResetGrowth()
+    {
+        currentGrowth = 0f;
+        currentStage = 0;
+        ApplyScaleImmediate();
+        onGrowthChanged?.Invoke();
+        Debug.Log("Kaiju growth reset to stage 0");
+    }
+
     void LevelUp()
     {
         currentStage++;
