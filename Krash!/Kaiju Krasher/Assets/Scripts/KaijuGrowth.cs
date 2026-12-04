@@ -12,7 +12,7 @@ public class KaijuGrowth : MonoBehaviour
     [Header("Scale")]
     public Transform scaleTarget;            // Assign the XR Origin (or the city root if you invert scale)
     public float baseScale = 1f;
-    public float scalePerStage = 1.8f;       // Multiplier applied each stage
+    public float scalePerStage = 0.6f;       // How much scale is ADDED each stage (linear)
     public bool invertScale = false;         // If true, scales the world down instead of the player up
 
     [Header("Events")]
@@ -71,7 +71,7 @@ public class KaijuGrowth : MonoBehaviour
         currentStage = 0;
         ApplyScaleImmediate();
         onGrowthChanged?.Invoke();
-        Debug.Log("Kaiju growth reset to stage 0");
+        Debug.Log($"Kaiju growth reset to stage 0 | scaleTarget={(scaleTarget != null ? scaleTarget.name : "NULL")} | new scale={targetScale}");
     }
 
     void LevelUp()
@@ -85,7 +85,8 @@ public class KaijuGrowth : MonoBehaviour
 
     void ApplyScaleImmediate()
     {
-        targetScale = baseScale * Mathf.Pow(scalePerStage, currentStage);
+        // Linear scaling: base + (stage * amount)
+        targetScale = baseScale + (currentStage * scalePerStage);
 
         if (scaleTarget != null)
         {
@@ -93,6 +94,12 @@ public class KaijuGrowth : MonoBehaviour
                 scaleTarget.localScale = Vector3.one / targetScale;
             else
                 scaleTarget.localScale = Vector3.one * targetScale;
+
+            Debug.Log($"Applied scale {scaleTarget.localScale} to {scaleTarget.name}");
+        }
+        else
+        {
+            Debug.LogWarning("scaleTarget is null — nothing was scaled!");
         }
     }
 

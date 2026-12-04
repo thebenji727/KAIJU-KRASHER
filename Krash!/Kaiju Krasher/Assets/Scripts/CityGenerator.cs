@@ -32,6 +32,11 @@ public class CityGenerator : MonoBehaviour
     public float propSpawnRadius = 12f;
     public float propOverlapCheckRadius = 1.5f;
 
+    [Header("Growth Values")]
+    public float buildingGrowth = 30f;
+    public float carGrowth = 12f;
+    public float propGrowth = 5f;
+
     [Header("Player Spawn")]
     [Tooltip("World position the player starts at. The city will be centered on this point.")]
     public Vector3 playerSpawnPoint = Vector3.zero;
@@ -95,6 +100,10 @@ public class CityGenerator : MonoBehaviour
                     building.transform.position = cellCenter;
                     building.transform.rotation = Quaternion.Euler(0f, Random.Range(0, 4) * 90f, 0f);
 
+                    // Add growth
+                    Destructible d = building.AddComponent<Destructible>();
+                    d.growthValue = buildingGrowth;
+
                     SpawnCarsAroundBuilding(cellCenter);
                 }
 
@@ -127,6 +136,10 @@ public class CityGenerator : MonoBehaviour
             GameObject car = Instantiate(carPrefab, cityRoot);
             car.transform.position = spawnPos;
             car.transform.rotation = Quaternion.Euler(0f, Random.Range(0f, 360f), 0f);
+
+            // Add growth
+            Destructible d = car.AddComponent<Destructible>();
+            d.growthValue = carGrowth;
         }
     }
 
@@ -135,7 +148,7 @@ public class CityGenerator : MonoBehaviour
         if (propPrefabs.Count == 0) return;
 
         int propCount = Random.Range(minPropsPerCell, maxPropsPerCell + 1);
-        float minPropDistance = propOverlapCheckRadius;   // reuse the existing slider as the min distance
+        float minPropDistance = propOverlapCheckRadius;
 
         for (int i = 0; i < propCount; i++)
         {
@@ -158,11 +171,10 @@ public class CityGenerator : MonoBehaviour
             }
             if (tooClose) continue;
 
-            // Optional: still do a quick physics check against buildings/ground if you want
+            // Optional physics check
             Vector3 checkPos = spawnPos + Vector3.up * 0.75f;
             if (Physics.CheckSphere(checkPos, 0.5f, ~0, QueryTriggerInteraction.Ignore))
             {
-                // Uncomment the next line if you also want to avoid buildings
                 // continue;
             }
 
@@ -170,6 +182,10 @@ public class CityGenerator : MonoBehaviour
             GameObject prop = Instantiate(propPrefab, cityRoot);
             prop.transform.position = spawnPos;
             prop.transform.rotation = Quaternion.Euler(0f, Random.Range(0f, 360f), 0f);
+
+            // Add growth
+            Destructible d = prop.AddComponent<Destructible>();
+            d.growthValue = propGrowth;
 
             // Remember this prop’s position so later props avoid it
             spawnedPropPositions.Add(spawnPos);
@@ -181,7 +197,12 @@ public class CityGenerator : MonoBehaviour
     {
         if (cityRoot != null)
         {
-            DestroyImmediate(cityRoot.gameObject);
+            // DestroyImmediate can be flaky in Play Mode
+            if (Application.isPlaying)
+                Destroy(cityRoot.gameObject);
+            else
+                DestroyImmediate(cityRoot.gameObject);
+
             cityRoot = null;
         }
     }
