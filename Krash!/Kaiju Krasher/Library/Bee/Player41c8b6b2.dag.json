@@ -198,158 +198,158 @@
       "DebugActionIndex": 0
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/globalgamemanagers",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/globalgamemanagers",
       "DisplayName": "Copying globalgamemanagers",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/globalgamemanagers"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/globalgamemanagers"
+        "ProjectBuild/Kaiju Krasher_Data/globalgamemanagers"
       ],
       "DebugActionIndex": 1
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/globalgamemanagers.assets",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/globalgamemanagers.assets",
       "DisplayName": "Copying globalgamemanagers.assets",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/globalgamemanagers.assets"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/globalgamemanagers.assets"
+        "ProjectBuild/Kaiju Krasher_Data/globalgamemanagers.assets"
       ],
       "DebugActionIndex": 2
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/globalgamemanagers.assets.resS",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/globalgamemanagers.assets.resS",
       "DisplayName": "Copying globalgamemanagers.assets.resS",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/globalgamemanagers.assets.resS"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/globalgamemanagers.assets.resS"
+        "ProjectBuild/Kaiju Krasher_Data/globalgamemanagers.assets.resS"
       ],
       "DebugActionIndex": 3
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/level0",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/level0",
       "DisplayName": "Copying level0",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/level0"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/level0"
+        "ProjectBuild/Kaiju Krasher_Data/level0"
       ],
       "DebugActionIndex": 4
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/level0.resS",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/level0.resS",
       "DisplayName": "Copying level0.resS",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/level0.resS"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/level0.resS"
+        "ProjectBuild/Kaiju Krasher_Data/level0.resS"
       ],
       "DebugActionIndex": 5
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/resources.assets",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/resources.assets",
       "DisplayName": "Copying resources.assets",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/resources.assets"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/resources.assets"
+        "ProjectBuild/Kaiju Krasher_Data/resources.assets"
       ],
       "DebugActionIndex": 6
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/resources.assets.resS",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/resources.assets.resS",
       "DisplayName": "Copying resources.assets.resS",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/resources.assets.resS"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/resources.assets.resS"
+        "ProjectBuild/Kaiju Krasher_Data/resources.assets.resS"
       ],
       "DebugActionIndex": 7
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Resources/unity_builtin_extra",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Resources/unity_builtin_extra",
       "DisplayName": "Copying unity_builtin_extra",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/Resources/unity_builtin_extra"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Resources/unity_builtin_extra"
+        "ProjectBuild/Kaiju Krasher_Data/Resources/unity_builtin_extra"
       ],
       "DebugActionIndex": 8
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/RuntimeInitializeOnLoads.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/RuntimeInitializeOnLoads.json",
       "DisplayName": "Copying RuntimeInitializeOnLoads.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/RuntimeInitializeOnLoads.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/RuntimeInitializeOnLoads.json"
+        "ProjectBuild/Kaiju Krasher_Data/RuntimeInitializeOnLoads.json"
       ],
       "DebugActionIndex": 9
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/ScriptingAssemblies.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/ScriptingAssemblies.json",
       "DisplayName": "Copying ScriptingAssemblies.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/ScriptingAssemblies.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/ScriptingAssemblies.json"
+        "ProjectBuild/Kaiju Krasher_Data/ScriptingAssemblies.json"
       ],
       "DebugActionIndex": 10
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/sharedassets0.assets",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/sharedassets0.assets",
       "DisplayName": "Copying sharedassets0.assets",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/sharedassets0.assets"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/sharedassets0.assets"
+        "ProjectBuild/Kaiju Krasher_Data/sharedassets0.assets"
       ],
       "DebugActionIndex": 11
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/sharedassets0.assets.resS",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/sharedassets0.assets.resS",
       "DisplayName": "Copying sharedassets0.assets.resS",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/sharedassets0.assets.resS"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/sharedassets0.assets.resS"
+        "ProjectBuild/Kaiju Krasher_Data/sharedassets0.assets.resS"
       ],
       "DebugActionIndex": 12
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/sharedassets0.resource",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/sharedassets0.resource",
       "DisplayName": "Copying sharedassets0.resource",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PlayerDataCache/Win64/Data/sharedassets0.resource"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/sharedassets0.resource"
+        "ProjectBuild/Kaiju Krasher_Data/sharedassets0.resource"
       ],
       "DebugActionIndex": 13
     },
@@ -508,7 +508,7 @@
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Xml.dll",
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.dll",
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/mscorlib.dll",
-        "Library/Bee/Playerc8e6c704-inputdata.json",
+        "Library/Bee/Player41c8b6b2-inputdata.json",
         "Library/Bee/artifacts/csharpactions/boot.config_tyr4.info",
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/BuildPipeline/Bee.BuildTools.dll",
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/BuildPipeline/Bee.Core.dll",
@@ -557,14 +557,14 @@
       "DebugActionIndex": 15
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/boot.config",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/boot.config",
       "DisplayName": "Copying boot.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/Bee/artifacts/WinPlayerBuildProgram/boot.config"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/boot.config"
+        "ProjectBuild/Kaiju Krasher_Data/boot.config"
       ],
       "ToBuildDependencies": [
         15
@@ -572,1730 +572,1730 @@
       "DebugActionIndex": 16
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/actions.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/actions.json",
       "DisplayName": "Copying actions.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/actions.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/actions.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/actions.json"
       ],
       "DebugActionIndex": 17
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_holographic_controller.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_holographic_controller.json",
       "DisplayName": "Copying bindings_holographic_controller.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_holographic_controller.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_holographic_controller.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_holographic_controller.json"
       ],
       "DebugActionIndex": 18
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_knuckles.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_knuckles.json",
       "DisplayName": "Copying bindings_knuckles.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_knuckles.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_knuckles.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_knuckles.json"
       ],
       "DebugActionIndex": 19
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_logitech_stylus.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_logitech_stylus.json",
       "DisplayName": "Copying bindings_logitech_stylus.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_logitech_stylus.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_logitech_stylus.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_logitech_stylus.json"
       ],
       "DebugActionIndex": 20
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json",
       "DisplayName": "Copying bindings_oculus_touch.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_oculus_touch.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json"
       ],
       "DebugActionIndex": 21
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_controller.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_controller.json",
       "DisplayName": "Copying bindings_vive_controller.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_vive_controller.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_controller.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_controller.json"
       ],
       "DebugActionIndex": 22
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_cosmos_controller.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_cosmos_controller.json",
       "DisplayName": "Copying bindings_vive_cosmos_controller.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/bindings_vive_cosmos_controller.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_cosmos_controller.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/bindings_vive_cosmos_controller.json"
       ],
       "DebugActionIndex": 23
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_holographic_hmd.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_holographic_hmd.json",
       "DisplayName": "Copying binding_holographic_hmd.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_holographic_hmd.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_holographic_hmd.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_holographic_hmd.json"
       ],
       "DebugActionIndex": 24
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_index_hmd.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_index_hmd.json",
       "DisplayName": "Copying binding_index_hmd.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_index_hmd.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_index_hmd.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_index_hmd.json"
       ],
       "DebugActionIndex": 25
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_rift.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_rift.json",
       "DisplayName": "Copying binding_rift.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_rift.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_rift.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_rift.json"
       ],
       "DebugActionIndex": 26
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive.json",
       "DisplayName": "Copying binding_vive.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_vive.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive.json"
       ],
       "DebugActionIndex": 27
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_cosmos.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_cosmos.json",
       "DisplayName": "Copying binding_vive_cosmos.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_vive_cosmos.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_cosmos.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_cosmos.json"
       ],
       "DebugActionIndex": 28
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_pro.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_pro.json",
       "DisplayName": "Copying binding_vive_pro.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_vive_pro.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_pro.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_pro.json"
       ],
       "DebugActionIndex": 29
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_tracker_camera.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_tracker_camera.json",
       "DisplayName": "Copying binding_vive_tracker_camera.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Assets/StreamingAssets/SteamVR/binding_vive_tracker_camera.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_tracker_camera.json"
+        "ProjectBuild/Kaiju Krasher_Data/StreamingAssets/SteamVR/binding_vive_tracker_camera.json"
       ],
       "DebugActionIndex": 30
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/UnitySubsystems/OculusXRPlugin/UnitySubsystemsManifest.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/OculusXRPlugin/UnitySubsystemsManifest.json",
       "DisplayName": "Copying UnitySubsystemsManifest.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Temp/StagingArea/Data/UnitySubsystems/OculusXRPlugin/UnitySubsystemsManifest.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/UnitySubsystems/OculusXRPlugin/UnitySubsystemsManifest.json"
+        "ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/OculusXRPlugin/UnitySubsystemsManifest.json"
       ],
       "DebugActionIndex": 31
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json",
       "DisplayName": "Copying UnitySubsystemsManifest.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Temp/StagingArea/Data/UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json"
+        "ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json"
       ],
       "DebugActionIndex": 32
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json",
       "DisplayName": "Copying UnitySubsystemsManifest.json",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Temp/StagingArea/Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json"
+        "ProjectBuild/Kaiju Krasher_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json"
       ],
       "DebugActionIndex": 33
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Plugins/x86_64/libonigwrap.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/libonigwrap.dll",
       "DisplayName": "Copying libonigwrap.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PackageCache/com.unity.collab-proxy@2.12.4/Lib/Editor/TextMateSharp/Onigwrap/libonigwrap/win-x64/libonigwrap.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Plugins/x86_64/libonigwrap.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/libonigwrap.dll"
       ],
       "DebugActionIndex": 34
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Plugins/x86_64/XRSimulationSubsystem.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/XRSimulationSubsystem.dll",
       "DisplayName": "Copying XRSimulationSubsystem.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/PackageCache/com.unity.xr.arfoundation@5.2.2/Runtime/Simulation/Plugins/windows/XRSimulationSubsystem.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Plugins/x86_64/XRSimulationSubsystem.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/XRSimulationSubsystem.dll"
       ],
       "DebugActionIndex": 35
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Plugins/x86_64/ucrtbased.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/ucrtbased.dll",
       "DisplayName": "Copying ucrtbased.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Packages/com.valvesoftware.unity.openvr/Runtime/x64/ucrtbased.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Plugins/x86_64/ucrtbased.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/ucrtbased.dll"
       ],
       "DebugActionIndex": 36
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Plugins/x86_64/openvr_api.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/openvr_api.dll",
       "DisplayName": "Copying openvr_api.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Packages/com.valvesoftware.unity.openvr/Runtime/x64/openvr_api.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Plugins/x86_64/openvr_api.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/openvr_api.dll"
       ],
       "DebugActionIndex": 37
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Plugins/x86_64/XRSDKOpenVR.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/XRSDKOpenVR.dll",
       "DisplayName": "Copying XRSDKOpenVR.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Packages/com.valvesoftware.unity.openvr/Runtime/x64/XRSDKOpenVR.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Plugins/x86_64/XRSDKOpenVR.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Plugins/x86_64/XRSDKOpenVR.dll"
       ],
       "DebugActionIndex": 38
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AIModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AIModule.dll",
       "DisplayName": "Copying UnityEngine.AIModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AIModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AIModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AIModule.dll"
       ],
       "DebugActionIndex": 39
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ARModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ARModule.dll",
       "DisplayName": "Copying UnityEngine.ARModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ARModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ARModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ARModule.dll"
       ],
       "DebugActionIndex": 40
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AccessibilityModule.dll",
       "DisplayName": "Copying UnityEngine.AccessibilityModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AccessibilityModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AccessibilityModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AccessibilityModule.dll"
       ],
       "DebugActionIndex": 41
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AndroidJNIModule.dll",
       "DisplayName": "Copying UnityEngine.AndroidJNIModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AndroidJNIModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AndroidJNIModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AndroidJNIModule.dll"
       ],
       "DebugActionIndex": 42
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AnimationModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AnimationModule.dll",
       "DisplayName": "Copying UnityEngine.AnimationModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AnimationModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AnimationModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AnimationModule.dll"
       ],
       "DebugActionIndex": 43
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AssetBundleModule.dll",
       "DisplayName": "Copying UnityEngine.AssetBundleModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AssetBundleModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AssetBundleModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AssetBundleModule.dll"
       ],
       "DebugActionIndex": 44
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.AudioModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AudioModule.dll",
       "DisplayName": "Copying UnityEngine.AudioModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AudioModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.AudioModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.AudioModule.dll"
       ],
       "DebugActionIndex": 45
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClothModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClothModule.dll",
       "DisplayName": "Copying UnityEngine.ClothModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ClothModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClothModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClothModule.dll"
       ],
       "DebugActionIndex": 46
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClusterInputModule.dll",
       "DisplayName": "Copying UnityEngine.ClusterInputModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ClusterInputModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClusterInputModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClusterInputModule.dll"
       ],
       "DebugActionIndex": 47
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClusterRendererModule.dll",
       "DisplayName": "Copying UnityEngine.ClusterRendererModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ClusterRendererModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ClusterRendererModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ClusterRendererModule.dll"
       ],
       "DebugActionIndex": 48
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ContentLoadModule.dll",
       "DisplayName": "Copying UnityEngine.ContentLoadModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ContentLoadModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ContentLoadModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ContentLoadModule.dll"
       ],
       "DebugActionIndex": 49
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.CoreModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.CoreModule.dll",
       "DisplayName": "Copying UnityEngine.CoreModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.CoreModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.CoreModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.CoreModule.dll"
       ],
       "DebugActionIndex": 50
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.CrashReportingModule.dll",
       "DisplayName": "Copying UnityEngine.CrashReportingModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.CrashReportingModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.CrashReportingModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.CrashReportingModule.dll"
       ],
       "DebugActionIndex": 51
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.DSPGraphModule.dll",
       "DisplayName": "Copying UnityEngine.DSPGraphModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.DSPGraphModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.DSPGraphModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.DSPGraphModule.dll"
       ],
       "DebugActionIndex": 52
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.DirectorModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.DirectorModule.dll",
       "DisplayName": "Copying UnityEngine.DirectorModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.DirectorModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.DirectorModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.DirectorModule.dll"
       ],
       "DebugActionIndex": 53
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.GIModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GIModule.dll",
       "DisplayName": "Copying UnityEngine.GIModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.GIModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.GIModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GIModule.dll"
       ],
       "DebugActionIndex": 54
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GameCenterModule.dll",
       "DisplayName": "Copying UnityEngine.GameCenterModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.GameCenterModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.GameCenterModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GameCenterModule.dll"
       ],
       "DebugActionIndex": 55
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.GridModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GridModule.dll",
       "DisplayName": "Copying UnityEngine.GridModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.GridModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.GridModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.GridModule.dll"
       ],
       "DebugActionIndex": 56
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.HotReloadModule.dll",
       "DisplayName": "Copying UnityEngine.HotReloadModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.HotReloadModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.HotReloadModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.HotReloadModule.dll"
       ],
       "DebugActionIndex": 57
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.IMGUIModule.dll",
       "DisplayName": "Copying UnityEngine.IMGUIModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.IMGUIModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.IMGUIModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.IMGUIModule.dll"
       ],
       "DebugActionIndex": 58
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ImageConversionModule.dll",
       "DisplayName": "Copying UnityEngine.ImageConversionModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ImageConversionModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ImageConversionModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ImageConversionModule.dll"
       ],
       "DebugActionIndex": 59
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.InputLegacyModule.dll",
       "DisplayName": "Copying UnityEngine.InputLegacyModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.InputLegacyModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.InputLegacyModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.InputLegacyModule.dll"
       ],
       "DebugActionIndex": 60
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.InputModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.InputModule.dll",
       "DisplayName": "Copying UnityEngine.InputModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.InputModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.InputModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.InputModule.dll"
       ],
       "DebugActionIndex": 61
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.JSONSerializeModule.dll",
       "DisplayName": "Copying UnityEngine.JSONSerializeModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.JSONSerializeModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.JSONSerializeModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.JSONSerializeModule.dll"
       ],
       "DebugActionIndex": 62
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.LocalizationModule.dll",
       "DisplayName": "Copying UnityEngine.LocalizationModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.LocalizationModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.LocalizationModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.LocalizationModule.dll"
       ],
       "DebugActionIndex": 63
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.NVIDIAModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.NVIDIAModule.dll",
       "DisplayName": "Copying UnityEngine.NVIDIAModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.NVIDIAModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.NVIDIAModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.NVIDIAModule.dll"
       ],
       "DebugActionIndex": 64
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ParticleSystemModule.dll",
       "DisplayName": "Copying UnityEngine.ParticleSystemModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ParticleSystemModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ParticleSystemModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ParticleSystemModule.dll"
       ],
       "DebugActionIndex": 65
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
       "DisplayName": "Copying UnityEngine.PerformanceReportingModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.PerformanceReportingModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.PerformanceReportingModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PerformanceReportingModule.dll"
       ],
       "DebugActionIndex": 66
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.Physics2DModule.dll",
       "DisplayName": "Copying UnityEngine.Physics2DModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.Physics2DModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.Physics2DModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.Physics2DModule.dll"
       ],
       "DebugActionIndex": 67
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PhysicsModule.dll",
       "DisplayName": "Copying UnityEngine.PhysicsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.PhysicsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.PhysicsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PhysicsModule.dll"
       ],
       "DebugActionIndex": 68
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ProfilerModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ProfilerModule.dll",
       "DisplayName": "Copying UnityEngine.ProfilerModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ProfilerModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ProfilerModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ProfilerModule.dll"
       ],
       "DebugActionIndex": 69
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PropertiesModule.dll",
       "DisplayName": "Copying UnityEngine.PropertiesModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.PropertiesModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.PropertiesModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.PropertiesModule.dll"
       ],
       "DebugActionIndex": 70
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
       "DisplayName": "Copying UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
       ],
       "DebugActionIndex": 71
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
       "DisplayName": "Copying UnityEngine.ScreenCaptureModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ScreenCaptureModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.ScreenCaptureModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.ScreenCaptureModule.dll"
       ],
       "DebugActionIndex": 72
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SharedInternalsModule.dll",
       "DisplayName": "Copying UnityEngine.SharedInternalsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SharedInternalsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SharedInternalsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SharedInternalsModule.dll"
       ],
       "DebugActionIndex": 73
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpriteMaskModule.dll",
       "DisplayName": "Copying UnityEngine.SpriteMaskModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SpriteMaskModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpriteMaskModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpriteMaskModule.dll"
       ],
       "DebugActionIndex": 74
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpriteShapeModule.dll",
       "DisplayName": "Copying UnityEngine.SpriteShapeModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SpriteShapeModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpriteShapeModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpriteShapeModule.dll"
       ],
       "DebugActionIndex": 75
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.StreamingModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.StreamingModule.dll",
       "DisplayName": "Copying UnityEngine.StreamingModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.StreamingModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.StreamingModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.StreamingModule.dll"
       ],
       "DebugActionIndex": 76
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SubstanceModule.dll",
       "DisplayName": "Copying UnityEngine.SubstanceModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SubstanceModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SubstanceModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SubstanceModule.dll"
       ],
       "DebugActionIndex": 77
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SubsystemsModule.dll",
       "DisplayName": "Copying UnityEngine.SubsystemsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SubsystemsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SubsystemsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SubsystemsModule.dll"
       ],
       "DebugActionIndex": 78
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TLSModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TLSModule.dll",
       "DisplayName": "Copying UnityEngine.TLSModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TLSModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TLSModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TLSModule.dll"
       ],
       "DebugActionIndex": 79
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TerrainModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TerrainModule.dll",
       "DisplayName": "Copying UnityEngine.TerrainModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TerrainModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TerrainModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TerrainModule.dll"
       ],
       "DebugActionIndex": 80
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
       "DisplayName": "Copying UnityEngine.TerrainPhysicsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TerrainPhysicsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TerrainPhysicsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TerrainPhysicsModule.dll"
       ],
       "DebugActionIndex": 81
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
       "DisplayName": "Copying UnityEngine.TextCoreFontEngineModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TextCoreFontEngineModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll"
       ],
       "DebugActionIndex": 82
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
       "DisplayName": "Copying UnityEngine.TextCoreTextEngineModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TextCoreTextEngineModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll"
       ],
       "DebugActionIndex": 83
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextRenderingModule.dll",
       "DisplayName": "Copying UnityEngine.TextRenderingModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TextRenderingModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TextRenderingModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TextRenderingModule.dll"
       ],
       "DebugActionIndex": 84
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.TilemapModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TilemapModule.dll",
       "DisplayName": "Copying UnityEngine.TilemapModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TilemapModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.TilemapModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.TilemapModule.dll"
       ],
       "DebugActionIndex": 85
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UIElementsModule.dll",
       "DisplayName": "Copying UnityEngine.UIElementsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UIElementsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UIElementsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UIElementsModule.dll"
       ],
       "DebugActionIndex": 86
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UIModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UIModule.dll",
       "DisplayName": "Copying UnityEngine.UIModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UIModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UIModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UIModule.dll"
       ],
       "DebugActionIndex": 87
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UmbraModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UmbraModule.dll",
       "DisplayName": "Copying UnityEngine.UmbraModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UmbraModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UmbraModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UmbraModule.dll"
       ],
       "DebugActionIndex": 88
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
       "DisplayName": "Copying UnityEngine.UnityAnalyticsCommonModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityAnalyticsCommonModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll"
       ],
       "DebugActionIndex": 89
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
       "DisplayName": "Copying UnityEngine.UnityAnalyticsModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityAnalyticsModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityAnalyticsModule.dll"
       ],
       "DebugActionIndex": 90
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityConnectModule.dll",
       "DisplayName": "Copying UnityEngine.UnityConnectModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityConnectModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityConnectModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityConnectModule.dll"
       ],
       "DebugActionIndex": 91
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityCurlModule.dll",
       "DisplayName": "Copying UnityEngine.UnityCurlModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityCurlModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityCurlModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityCurlModule.dll"
       ],
       "DebugActionIndex": 92
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityTestProtocolModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityTestProtocolModule.dll",
       "DisplayName": "Copying UnityEngine.UnityTestProtocolModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityTestProtocolModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityTestProtocolModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityTestProtocolModule.dll"
       ],
       "DebugActionIndex": 93
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
       "DisplayName": "Copying UnityEngine.UnityWebRequestAssetBundleModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll"
       ],
       "DebugActionIndex": 94
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
       "DisplayName": "Copying UnityEngine.UnityWebRequestAudioModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestAudioModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll"
       ],
       "DebugActionIndex": 95
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
       "DisplayName": "Copying UnityEngine.UnityWebRequestModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestModule.dll"
       ],
       "DebugActionIndex": 96
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
       "DisplayName": "Copying UnityEngine.UnityWebRequestTextureModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestTextureModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll"
       ],
       "DebugActionIndex": 97
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
       "DisplayName": "Copying UnityEngine.UnityWebRequestWWWModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestWWWModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll"
       ],
       "DebugActionIndex": 98
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.VFXModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VFXModule.dll",
       "DisplayName": "Copying UnityEngine.VFXModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.VFXModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.VFXModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VFXModule.dll"
       ],
       "DebugActionIndex": 99
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.VRModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VRModule.dll",
       "DisplayName": "Copying UnityEngine.VRModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.VRModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.VRModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VRModule.dll"
       ],
       "DebugActionIndex": 100
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VehiclesModule.dll",
       "DisplayName": "Copying UnityEngine.VehiclesModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.VehiclesModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.VehiclesModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VehiclesModule.dll"
       ],
       "DebugActionIndex": 101
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.VideoModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VideoModule.dll",
       "DisplayName": "Copying UnityEngine.VideoModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.VideoModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.VideoModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VideoModule.dll"
       ],
       "DebugActionIndex": 102
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
       "DisplayName": "Copying UnityEngine.VirtualTexturingModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.VirtualTexturingModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.VirtualTexturingModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.VirtualTexturingModule.dll"
       ],
       "DebugActionIndex": 103
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.WindModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.WindModule.dll",
       "DisplayName": "Copying UnityEngine.WindModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.WindModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.WindModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.WindModule.dll"
       ],
       "DebugActionIndex": 104
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.XRModule.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.XRModule.dll",
       "DisplayName": "Copying UnityEngine.XRModule.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.XRModule.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.XRModule.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.XRModule.dll"
       ],
       "DebugActionIndex": 105
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.dll",
       "DisplayName": "Copying UnityEngine.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.dll"
       ],
       "DebugActionIndex": 106
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Assembly-CSharp.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Assembly-CSharp.dll",
       "DisplayName": "Copying Assembly-CSharp.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Assembly-CSharp.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Assembly-CSharp.dll"
       ],
       "DebugActionIndex": 107
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.Management.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Management.dll",
       "DisplayName": "Copying Unity.XR.Management.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.Management.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.Management.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Management.dll"
       ],
       "DebugActionIndex": 108
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.Postprocessing.Runtime.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Postprocessing.Runtime.dll",
       "DisplayName": "Copying Unity.Postprocessing.Runtime.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.Postprocessing.Runtime.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.Postprocessing.Runtime.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Postprocessing.Runtime.dll"
       ],
       "DebugActionIndex": 109
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/SteamVR.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/SteamVR.dll",
       "DisplayName": "Copying SteamVR.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/SteamVR.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/SteamVR.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/SteamVR.dll"
       ],
       "DebugActionIndex": 110
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/SteamVR_Actions.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/SteamVR_Actions.dll",
       "DisplayName": "Copying SteamVR_Actions.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/SteamVR_Actions.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/SteamVR_Actions.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/SteamVR_Actions.dll"
       ],
       "DebugActionIndex": 111
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.ConformanceAutomation.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.ConformanceAutomation.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.Features.ConformanceAutomation.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.ConformanceAutomation.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.ConformanceAutomation.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.ConformanceAutomation.dll"
       ],
       "DebugActionIndex": 112
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Flow.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Flow.dll",
       "DisplayName": "Copying Unity.VisualScripting.Flow.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Flow.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Flow.dll"
       ],
       "DebugActionIndex": 113
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MockRuntime.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MockRuntime.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.Features.MockRuntime.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MockRuntime.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MockRuntime.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MockRuntime.dll"
       ],
       "DebugActionIndex": 114
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.CoreUtils.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.CoreUtils.dll",
       "DisplayName": "Copying Unity.XR.CoreUtils.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.CoreUtils.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.CoreUtils.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.CoreUtils.dll"
       ],
       "DebugActionIndex": 115
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.Simulation.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Simulation.dll",
       "DisplayName": "Copying Unity.XR.Simulation.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.Simulation.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.Simulation.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Simulation.dll"
       ],
       "DebugActionIndex": 116
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.dll"
       ],
       "DebugActionIndex": 117
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARSubsystems.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARSubsystems.dll",
       "DisplayName": "Copying Unity.XR.ARSubsystems.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.ARSubsystems.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARSubsystems.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARSubsystems.dll"
       ],
       "DebugActionIndex": 118
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MetaQuestSupport.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MetaQuestSupport.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.Features.MetaQuestSupport.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MetaQuestSupport.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MetaQuestSupport.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.MetaQuestSupport.dll"
       ],
       "DebugActionIndex": 119
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.VisualScripting.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.VisualScripting.dll",
       "DisplayName": "Copying Unity.XR.ARFoundation.VisualScripting.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.ARFoundation.VisualScripting.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.VisualScripting.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.VisualScripting.dll"
       ],
       "DebugActionIndex": 120
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenVR.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenVR.dll",
       "DisplayName": "Copying Unity.XR.OpenVR.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenVR.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenVR.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenVR.dll"
       ],
       "DebugActionIndex": 121
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.TextMeshPro.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.TextMeshPro.dll",
       "DisplayName": "Copying Unity.TextMeshPro.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.TextMeshPro.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.TextMeshPro.dll"
       ],
       "DebugActionIndex": 122
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.OculusQuestSupport.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.OculusQuestSupport.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.Features.OculusQuestSupport.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.OculusQuestSupport.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.OculusQuestSupport.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.OculusQuestSupport.dll"
       ],
       "DebugActionIndex": 123
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.Interaction.Toolkit.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Interaction.Toolkit.dll",
       "DisplayName": "Copying Unity.XR.Interaction.Toolkit.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.Interaction.Toolkit.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.Interaction.Toolkit.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Interaction.Toolkit.dll"
       ],
       "DebugActionIndex": 124
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.RuntimeDebugger.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.RuntimeDebugger.dll",
       "DisplayName": "Copying Unity.XR.OpenXR.Features.RuntimeDebugger.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.RuntimeDebugger.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.RuntimeDebugger.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.OpenXR.Features.RuntimeDebugger.dll"
       ],
       "DebugActionIndex": 125
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.dll",
       "DisplayName": "Copying Unity.XR.ARFoundation.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.ARFoundation.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.dll"
       ],
       "DebugActionIndex": 126
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll",
       "DisplayName": "Copying UnityEngine.XR.LegacyInputHelpers.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/UnityEngine.XR.LegacyInputHelpers.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll"
       ],
       "DebugActionIndex": 127
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Core.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Core.dll",
       "DisplayName": "Copying Unity.VisualScripting.Core.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Core.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Core.dll"
       ],
       "DebugActionIndex": 128
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpatialTracking.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpatialTracking.dll",
       "DisplayName": "Copying UnityEngine.SpatialTracking.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/UnityEngine.SpatialTracking.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.SpatialTracking.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.SpatialTracking.dll"
       ],
       "DebugActionIndex": 129
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/UnityEngine.UI.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UI.dll",
       "DisplayName": "Copying UnityEngine.UI.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/UnityEngine.UI.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/UnityEngine.UI.dll"
       ],
       "DebugActionIndex": 130
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.Timeline.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Timeline.dll",
       "DisplayName": "Copying Unity.Timeline.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.Timeline.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.Timeline.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Timeline.dll"
       ],
       "DebugActionIndex": 131
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.InputSystem.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.InputSystem.dll",
       "DisplayName": "Copying Unity.InputSystem.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.InputSystem.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.InputSystem.dll"
       ],
       "DebugActionIndex": 132
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.InputSystem.ForUI.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.InputSystem.ForUI.dll",
       "DisplayName": "Copying Unity.InputSystem.ForUI.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.ForUI.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.InputSystem.ForUI.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.InputSystem.ForUI.dll"
       ],
       "DebugActionIndex": 133
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.Oculus.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Oculus.dll",
       "DisplayName": "Copying Unity.XR.Oculus.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.Oculus.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.Oculus.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.Oculus.dll"
       ],
       "DebugActionIndex": 134
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.InternalUtils.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.InternalUtils.dll",
       "DisplayName": "Copying Unity.XR.ARFoundation.InternalUtils.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.XR.ARFoundation.InternalUtils.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.InternalUtils.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.XR.ARFoundation.InternalUtils.dll"
       ],
       "DebugActionIndex": 135
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.Mathematics.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Mathematics.dll",
       "DisplayName": "Copying Unity.Mathematics.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.Mathematics.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.Mathematics.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.Mathematics.dll"
       ],
       "DebugActionIndex": 136
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.State.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.State.dll",
       "DisplayName": "Copying Unity.VisualScripting.State.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.State.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.State.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.State.dll"
       ],
       "DebugActionIndex": 137
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll",
       "DisplayName": "Copying Unity.VisualScripting.Antlr3.Runtime.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/PackageCache/com.unity.visualscripting@1.9.4/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll"
       ],
       "DebugActionIndex": 138
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Valve.Newtonsoft.Json.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Valve.Newtonsoft.Json.dll",
       "DisplayName": "Copying Valve.Newtonsoft.Json.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Assets/SteamVR/Input/Plugins/JSON.NET/Valve.Newtonsoft.Json.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Valve.Newtonsoft.Json.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Valve.Newtonsoft.Json.dll"
       ],
       "DebugActionIndex": 139
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/netstandard.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/netstandard.dll",
       "DisplayName": "Copying netstandard.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/Facades/netstandard.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/netstandard.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/netstandard.dll"
       ],
       "DebugActionIndex": 140
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/Mono.Security.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/Mono.Security.dll",
       "DisplayName": "Copying Mono.Security.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/Mono.Security.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/Mono.Security.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/Mono.Security.dll"
       ],
       "DebugActionIndex": 141
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.ComponentModel.Composition.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.ComponentModel.Composition.dll",
       "DisplayName": "Copying System.ComponentModel.Composition.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.ComponentModel.Composition.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.ComponentModel.Composition.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.ComponentModel.Composition.dll"
       ],
       "DebugActionIndex": 142
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Configuration.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Configuration.dll",
       "DisplayName": "Copying System.Configuration.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Configuration.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Configuration.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Configuration.dll"
       ],
       "DebugActionIndex": 143
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Core.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Core.dll",
       "DisplayName": "Copying System.Core.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Core.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Core.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Core.dll"
       ],
       "DebugActionIndex": 144
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Data.DataSetExtensions.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Data.DataSetExtensions.dll",
       "DisplayName": "Copying System.Data.DataSetExtensions.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Data.DataSetExtensions.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Data.DataSetExtensions.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Data.DataSetExtensions.dll"
       ],
       "DebugActionIndex": 145
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Data.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Data.dll",
       "DisplayName": "Copying System.Data.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Data.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Data.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Data.dll"
       ],
       "DebugActionIndex": 146
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Drawing.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Drawing.dll",
       "DisplayName": "Copying System.Drawing.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Drawing.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Drawing.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Drawing.dll"
       ],
       "DebugActionIndex": 147
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.EnterpriseServices.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.EnterpriseServices.dll",
       "DisplayName": "Copying System.EnterpriseServices.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.EnterpriseServices.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.EnterpriseServices.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.EnterpriseServices.dll"
       ],
       "DebugActionIndex": 148
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.IO.Compression.FileSystem.dll",
       "DisplayName": "Copying System.IO.Compression.FileSystem.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.IO.Compression.FileSystem.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.IO.Compression.FileSystem.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.IO.Compression.FileSystem.dll"
       ],
       "DebugActionIndex": 149
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.IO.Compression.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.IO.Compression.dll",
       "DisplayName": "Copying System.IO.Compression.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.IO.Compression.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.IO.Compression.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.IO.Compression.dll"
       ],
       "DebugActionIndex": 150
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Net.Http.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Net.Http.dll",
       "DisplayName": "Copying System.Net.Http.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Net.Http.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Net.Http.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Net.Http.dll"
       ],
       "DebugActionIndex": 151
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Numerics.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Numerics.dll",
       "DisplayName": "Copying System.Numerics.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Numerics.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Numerics.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Numerics.dll"
       ],
       "DebugActionIndex": 152
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Runtime.Serialization.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Runtime.Serialization.dll",
       "DisplayName": "Copying System.Runtime.Serialization.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Runtime.Serialization.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Runtime.Serialization.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Runtime.Serialization.dll"
       ],
       "DebugActionIndex": 153
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Security.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Security.dll",
       "DisplayName": "Copying System.Security.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Security.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Security.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Security.dll"
       ],
       "DebugActionIndex": 154
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.ServiceModel.Internals.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.ServiceModel.Internals.dll",
       "DisplayName": "Copying System.ServiceModel.Internals.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.ServiceModel.Internals.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.ServiceModel.Internals.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.ServiceModel.Internals.dll"
       ],
       "DebugActionIndex": 155
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Transactions.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Transactions.dll",
       "DisplayName": "Copying System.Transactions.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Transactions.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Transactions.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Transactions.dll"
       ],
       "DebugActionIndex": 156
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Xml.Linq.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Xml.Linq.dll",
       "DisplayName": "Copying System.Xml.Linq.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Xml.Linq.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Xml.Linq.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Xml.Linq.dll"
       ],
       "DebugActionIndex": 157
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.Xml.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.Xml.dll",
       "DisplayName": "Copying System.Xml.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.Xml.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.Xml.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.Xml.dll"
       ],
       "DebugActionIndex": 158
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/System.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/System.dll",
       "DisplayName": "Copying System.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/System.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/System.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/System.dll"
       ],
       "DebugActionIndex": 159
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Managed/mscorlib.dll",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Managed/mscorlib.dll",
       "DisplayName": "Copying mscorlib.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32/mscorlib.dll"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Managed/mscorlib.dll"
+        "ProjectBuild/Kaiju Krasher_Data/Managed/mscorlib.dll"
       ],
       "DebugActionIndex": 160
     },
@@ -2313,14 +2313,14 @@
       "DebugActionIndex": 161
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/app.info",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/app.info",
       "DisplayName": "Copying app.info",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/app.info"
+        "ProjectBuild/Kaiju Krasher_Data/app.info"
       ],
       "ToBuildDependencies": [
         161
@@ -2328,290 +2328,290 @@
       "DebugActionIndex": 162
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher_Data/Resources/unity default resources",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher_Data/Resources/unity default resources",
       "DisplayName": "Copying unity default resources",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/Data/Resources/unity default resources"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher_Data/Resources/unity default resources"
+        "ProjectBuild/Kaiju Krasher_Data/Resources/unity default resources"
       ],
       "DebugActionIndex": 163
     },
     {
-      "Annotation": "CopyFiles Builds/Kaiju Krasher.exe",
+      "Annotation": "CopyFiles ProjectBuild/Kaiju Krasher.exe",
       "DisplayName": "Copying Kaiju Krasher.exe",
       "ActionType": "CopyFiles",
       "Inputs": [
         "Temp/StagingArea/WindowsPlayer.exe"
       ],
       "Outputs": [
-        "Builds/Kaiju Krasher.exe"
+        "ProjectBuild/Kaiju Krasher.exe"
       ],
       "DebugActionIndex": 164
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
       "DisplayName": "Copying mono-2.0-bdwgc.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
+        "ProjectBuild/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
       ],
       "DebugActionIndex": 165
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
       "DisplayName": "Copying MonoPosixHelper.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll"
+        "ProjectBuild/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll"
       ],
       "DebugActionIndex": 166
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
       "DisplayName": "Copying Compat.browser",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser"
       ],
       "DebugActionIndex": 167
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
       "DisplayName": "Copying DefaultWsdlHelpGenerator.aspx",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx"
       ],
       "DebugActionIndex": 168
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/2.0/machine.config",
       "DisplayName": "Copying machine.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/2.0/machine.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/2.0/machine.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/2.0/machine.config"
       ],
       "DebugActionIndex": 169
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/2.0/settings.map",
       "DisplayName": "Copying settings.map",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/2.0/settings.map"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/2.0/settings.map"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/2.0/settings.map"
       ],
       "DebugActionIndex": 170
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/web.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/2.0/web.config",
       "DisplayName": "Copying web.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/2.0/web.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/2.0/web.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/2.0/web.config"
       ],
       "DebugActionIndex": 171
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
       "DisplayName": "Copying Compat.browser",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser"
       ],
       "DebugActionIndex": 172
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
       "DisplayName": "Copying DefaultWsdlHelpGenerator.aspx",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx"
       ],
       "DebugActionIndex": 173
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.0/machine.config",
       "DisplayName": "Copying machine.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.0/machine.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.0/machine.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.0/machine.config"
       ],
       "DebugActionIndex": 174
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.0/settings.map",
       "DisplayName": "Copying settings.map",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.0/settings.map"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.0/settings.map"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.0/settings.map"
       ],
       "DebugActionIndex": 175
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/web.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.0/web.config",
       "DisplayName": "Copying web.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.0/web.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.0/web.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.0/web.config"
       ],
       "DebugActionIndex": 176
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
       "DisplayName": "Copying Compat.browser",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser"
       ],
       "DebugActionIndex": 177
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
       "DisplayName": "Copying DefaultWsdlHelpGenerator.aspx",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx"
       ],
       "DebugActionIndex": 178
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.5/machine.config",
       "DisplayName": "Copying machine.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.5/machine.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.5/machine.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.5/machine.config"
       ],
       "DebugActionIndex": 179
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.5/settings.map",
       "DisplayName": "Copying settings.map",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.5/settings.map"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.5/settings.map"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.5/settings.map"
       ],
       "DebugActionIndex": 180
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/web.config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/4.5/web.config",
       "DisplayName": "Copying web.config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/4.5/web.config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/4.5/web.config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/4.5/web.config"
       ],
       "DebugActionIndex": 181
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/browscap.ini",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/browscap.ini",
       "DisplayName": "Copying browscap.ini",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/browscap.ini"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/browscap.ini"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/browscap.ini"
       ],
       "DebugActionIndex": 182
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/config",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/config",
       "DisplayName": "Copying config",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/config"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/config"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/config"
       ],
       "DebugActionIndex": 183
     },
     {
-      "Annotation": "CopyFiles Builds/MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "Annotation": "CopyFiles ProjectBuild/MonoBleedingEdge/etc/mono/mconfig/config.xml",
       "DisplayName": "Copying config.xml",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/MonoBleedingEdge/etc/mono/mconfig/config.xml"
       ],
       "Outputs": [
-        "Builds/MonoBleedingEdge/etc/mono/mconfig/config.xml"
+        "ProjectBuild/MonoBleedingEdge/etc/mono/mconfig/config.xml"
       ],
       "DebugActionIndex": 184
     },
     {
-      "Annotation": "CopyFiles Builds/UnityCrashHandler64.exe",
+      "Annotation": "CopyFiles ProjectBuild/UnityCrashHandler64.exe",
       "DisplayName": "Copying UnityCrashHandler64.exe",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/UnityCrashHandler64.exe"
       ],
       "Outputs": [
-        "Builds/UnityCrashHandler64.exe"
+        "ProjectBuild/UnityCrashHandler64.exe"
       ],
       "DebugActionIndex": 185
     },
     {
-      "Annotation": "CopyFiles Builds/UnityPlayer.dll",
+      "Annotation": "CopyFiles ProjectBuild/UnityPlayer.dll",
       "DisplayName": "Copying UnityPlayer.dll",
       "ActionType": "CopyFiles",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/UnityPlayer.dll"
       ],
       "Outputs": [
-        "Builds/UnityPlayer.dll"
+        "ProjectBuild/UnityPlayer.dll"
       ],
       "DebugActionIndex": 186
     },
@@ -2922,19 +2922,10 @@
       "File": "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/BuildPipeline/Unity.Options.dll"
     },
     {
-      "File": "Library/Bee/Playerc8e6c704-inputdata.json"
+      "File": "Library/Bee/Player41c8b6b2-inputdata.json"
     }
   ],
   "StatSignatures": [
-    {
-      "File": "Builds/GameAssembly.dll"
-    },
-    {
-      "File": "Builds/Kaiju Krasher.sln"
-    },
-    {
-      "File": "Builds/UnityCommon.props"
-    },
     {
       "File": "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport"
     },
@@ -2945,7 +2936,7 @@
       "File": "C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/Data/Resources"
     },
     {
-      "File": "Library/Bee/Playerc8e6c704-inputdata.json"
+      "File": "Library/Bee/Player41c8b6b2-inputdata.json"
     },
     {
       "File": "Library/PackageCache/com.unity.collab-proxy@2.12.4/Lib/Editor/TextMateSharp/Onigwrap/libonigwrap/win-x64/libonigwrap.dll"
@@ -2961,6 +2952,15 @@
     },
     {
       "File": "Packages/com.valvesoftware.unity.openvr/Runtime/x64/XRSDKOpenVR.dll"
+    },
+    {
+      "File": "ProjectBuild/GameAssembly.dll"
+    },
+    {
+      "File": "ProjectBuild/Kaiju Krasher.sln"
+    },
+    {
+      "File": "ProjectBuild/UnityCommon.props"
     }
   ],
   "GlobSignatures": [
@@ -3030,7 +3030,7 @@
   ],
   "SharedResources": [],
   "Scanners": [],
-  "Identifier": "Library/Bee/Playerc8e6c704.dag.json",
-  "PayloadsFile": "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/Playerc8e6c704.dag.payloads",
+  "Identifier": "Library/Bee/Player41c8b6b2.dag.json",
+  "PayloadsFile": "C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Library/Bee/Player41c8b6b2.dag.payloads",
   "RelativePathToRoot": "../.."
 }

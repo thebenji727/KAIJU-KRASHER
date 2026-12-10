@@ -294,159 +294,159 @@ ScriptsOnlyBuild:
     - Class: 111
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 16800}
+      Script: {instanceID: 16770}
     - Class: 114
-      Script: {instanceID: 16844}
+      Script: {instanceID: 16808}
     - Class: 114
-      Script: {instanceID: 17060}
+      Script: {instanceID: 16852}
     - Class: 114
-      Script: {instanceID: 17064}
+      Script: {instanceID: 17068}
     - Class: 114
-      Script: {instanceID: 18202}
+      Script: {instanceID: 17072}
     - Class: 114
-      Script: {instanceID: 18240}
+      Script: {instanceID: 17172}
     - Class: 114
-      Script: {instanceID: 18404}
+      Script: {instanceID: 18212}
     - Class: 114
-      Script: {instanceID: 18580}
+      Script: {instanceID: 18250}
     - Class: 114
-      Script: {instanceID: 18762}
+      Script: {instanceID: 18414}
     - Class: 114
-      Script: {instanceID: 18824}
+      Script: {instanceID: 18770}
     - Class: 114
-      Script: {instanceID: 18844}
+      Script: {instanceID: 18832}
     - Class: 114
-      Script: {instanceID: 19090}
+      Script: {instanceID: 18852}
     - Class: 114
-      Script: {instanceID: 19286}
+      Script: {instanceID: 19098}
     - Class: 114
-      Script: {instanceID: 19344}
+      Script: {instanceID: 19294}
     - Class: 114
-      Script: {instanceID: 19710}
+      Script: {instanceID: 19352}
     - Class: 114
-      Script: {instanceID: 19944}
+      Script: {instanceID: 19718}
     - Class: 114
-      Script: {instanceID: 20144}
+      Script: {instanceID: 19952}
     - Class: 114
-      Script: {instanceID: 20146}
+      Script: {instanceID: 20152}
     - Class: 114
-      Script: {instanceID: 20336}
+      Script: {instanceID: 20154}
     - Class: 114
-      Script: {instanceID: 20350}
+      Script: {instanceID: 20344}
     - Class: 114
-      Script: {instanceID: 20392}
+      Script: {instanceID: 20358}
     - Class: 114
-      Script: {instanceID: 20620}
+      Script: {instanceID: 20400}
     - Class: 114
-      Script: {instanceID: 20630}
+      Script: {instanceID: 20628}
     - Class: 114
-      Script: {instanceID: 20682}
+      Script: {instanceID: 20638}
     - Class: 114
-      Script: {instanceID: 20772}
+      Script: {instanceID: 20690}
     - Class: 114
-      Script: {instanceID: 20874}
+      Script: {instanceID: 20780}
     - Class: 114
-      Script: {instanceID: 21034}
+      Script: {instanceID: 20882}
     - Class: 114
-      Script: {instanceID: 21248}
+      Script: {instanceID: 21042}
     - Class: 114
-      Script: {instanceID: 21404}
+      Script: {instanceID: 21254}
     - Class: 114
-      Script: {instanceID: 21456}
+      Script: {instanceID: 21410}
     - Class: 114
-      Script: {instanceID: 21464}
+      Script: {instanceID: 21462}
     - Class: 114
-      Script: {instanceID: 21652}
+      Script: {instanceID: 21470}
     - Class: 114
-      Script: {instanceID: 21838}
+      Script: {instanceID: 21658}
     - Class: 114
-      Script: {instanceID: 21840}
+      Script: {instanceID: 21844}
     - Class: 114
-      Script: {instanceID: 22152}
+      Script: {instanceID: 21846}
     - Class: 114
-      Script: {instanceID: 22270}
+      Script: {instanceID: 22158}
     - Class: 114
-      Script: {instanceID: 22700}
+      Script: {instanceID: 22276}
     - Class: 114
-      Script: {instanceID: 22728}
+      Script: {instanceID: 22704}
     - Class: 114
-      Script: {instanceID: 22872}
+      Script: {instanceID: 22732}
     - Class: 114
-      Script: {instanceID: 23020}
+      Script: {instanceID: 22876}
     - Class: 114
-      Script: {instanceID: 23132}
+      Script: {instanceID: 23024}
     - Class: 114
-      Script: {instanceID: 23138}
+      Script: {instanceID: 23136}
     - Class: 114
-      Script: {instanceID: 23516}
+      Script: {instanceID: 23142}
     - Class: 114
-      Script: {instanceID: 23580}
+      Script: {instanceID: 23520}
     - Class: 114
-      Script: {instanceID: 23602}
+      Script: {instanceID: 23584}
     - Class: 114
-      Script: {instanceID: 23688}
+      Script: {instanceID: 23606}
     - Class: 114
-      Script: {instanceID: 24158}
+      Script: {instanceID: 23692}
     - Class: 114
-      Script: {instanceID: 24278}
+      Script: {instanceID: 24162}
     - Class: 114
-      Script: {instanceID: 24434}
+      Script: {instanceID: 24282}
     - Class: 114
-      Script: {instanceID: 24564}
+      Script: {instanceID: 24438}
     - Class: 114
-      Script: {instanceID: 24578}
+      Script: {instanceID: 24568}
     - Class: 114
-      Script: {instanceID: 24598}
+      Script: {instanceID: 24582}
     - Class: 114
-      Script: {instanceID: 24614}
+      Script: {instanceID: 24602}
     - Class: 114
       Script: {instanceID: 24618}
     - Class: 114
-      Script: {instanceID: 24722}
+      Script: {instanceID: 24622}
     - Class: 114
-      Script: {instanceID: 24966}
+      Script: {instanceID: 24726}
     - Class: 114
-      Script: {instanceID: 25012}
+      Script: {instanceID: 24970}
     - Class: 114
-      Script: {instanceID: 25126}
+      Script: {instanceID: 25016}
     - Class: 114
-      Script: {instanceID: 25240}
+      Script: {instanceID: 25130}
     - Class: 114
-      Script: {instanceID: 25344}
+      Script: {instanceID: 25244}
     - Class: 114
-      Script: {instanceID: 25450}
+      Script: {instanceID: 25348}
     - Class: 114
-      Script: {instanceID: 25508}
+      Script: {instanceID: 25454}
     - Class: 114
-      Script: {instanceID: 25780}
+      Script: {instanceID: 25512}
     - Class: 114
-      Script: {instanceID: 26032}
+      Script: {instanceID: 25784}
     - Class: 114
-      Script: {instanceID: 26034}
+      Script: {instanceID: 26036}
     - Class: 114
-      Script: {instanceID: 26068}
+      Script: {instanceID: 26038}
     - Class: 114
-      Script: {instanceID: 26206}
+      Script: {instanceID: 26072}
     - Class: 114
-      Script: {instanceID: 26448}
+      Script: {instanceID: 26210}
     - Class: 114
-      Script: {instanceID: 26592}
+      Script: {instanceID: 26452}
     - Class: 114
-      Script: {instanceID: 26728}
+      Script: {instanceID: 26596}
     - Class: 114
-      Script: {instanceID: 26900}
+      Script: {instanceID: 26732}
     - Class: 114
-      Script: {instanceID: 27258}
+      Script: {instanceID: 26904}
     - Class: 114
-      Script: {instanceID: 27352}
+      Script: {instanceID: 27260}
     - Class: 114
-      Script: {instanceID: 27778}
+      Script: {instanceID: 27354}
     - Class: 114
-      Script: {instanceID: 27884}
+      Script: {instanceID: 27780}
     - Class: 114
-      Script: {instanceID: 28030}
+      Script: {instanceID: 27886}
     - Class: 114
-      Script: {instanceID: 54642}
+      Script: {instanceID: 28032}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 120
@@ -478,6 +478,18 @@ ScriptsOnlyBuild:
     - Class: 224
       Script: {instanceID: 0}
   scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: e040c940b9863511cd6705c3eb6d5188
+    assemblyName: SteamVR
+    namespaceName: Valve.VR
+    className: SteamVR_Behaviour
+  - hash:
+      serializedVersion: 2
+      Hash: e8fb7a6fac6d7d4010ff66e603e87e9a
+    assemblyName: SteamVR
+    namespaceName: Unity.XR.OpenVR
+    className: OpenVRPackageInstaller
   - hash:
       serializedVersion: 2
       Hash: 67f2e533bbfe68206e21fd8cf233561c
@@ -598,6 +610,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.XR.Interaction.Toolkit
     namespaceName: UnityEngine.XR.Interaction.Toolkit.UI
     className: LazyFollow
+  - hash:
+      serializedVersion: 2
+      Hash: 1a3fee2166afa2a4394b1db6b537ce29
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ViveEmergencyMove
   - hash:
       serializedVersion: 2
       Hash: 618c25b927ee3d8c19037715838137c8
@@ -958,12 +976,6 @@ ScriptsOnlyBuild:
     assemblyName: Unity.XR.Simulation
     namespaceName: UnityEngine.XR.Simulation
     className: SimulatedAnchor
-  - hash:
-      serializedVersion: 2
-      Hash: e040c940b9863511cd6705c3eb6d5188
-    assemblyName: SteamVR
-    namespaceName: Valve.VR
-    className: SteamVR_Behaviour
   - hash:
       serializedVersion: 2
       Hash: 731480b83236435ed9fb94ca37cf5283
@@ -1516,12 +1528,6 @@ ScriptsOnlyBuild:
     assemblyName: SteamVR
     namespaceName: Valve.VR.Extras
     className: SteamVR_LaserPointer
-  - hash:
-      serializedVersion: 2
-      Hash: e8fb7a6fac6d7d4010ff66e603e87e9a
-    assemblyName: SteamVR
-    namespaceName: Unity.XR.OpenVR
-    className: OpenVRPackageInstaller
   - hash:
       serializedVersion: 2
       Hash: b47a71e7178002830b4eb440c4ea1e9c
@@ -3700,13 +3706,7 @@ ScriptsOnlyBuild:
     assemblyName: SteamVR
     namespaceName: Valve.VR
     className: SteamVR_Ears
-  - hash:
-      serializedVersion: 2
-      Hash: 1a3fee2166afa2a4394b1db6b537ce29
-    assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: ViveEmergencyMove
   platform: 19
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Builds/Kaiju Krasher.exe
+  playerPath: C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/ProjectBuild/Kaiju Krasher.exe
