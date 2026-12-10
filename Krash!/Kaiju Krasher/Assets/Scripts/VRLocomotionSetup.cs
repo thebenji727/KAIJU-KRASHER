@@ -1,24 +1,24 @@
-using System.Collections.Generic;
 using Unity.XR.CoreUtils;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
 
 /// <summary>
-/// One-stop VR rig setup for XR Interaction Toolkit 2.6.x (action based).
+/// One-stop VR rig setup for XR Interaction Toolkit 2.6.x (action based). Works with the scripts alone:
+/// no .inputactions asset and no Inspector wiring needed.
 ///
-/// What it does at runtime (Awake, before any other script's Start):
-///  1. Finds the XR Origin, assigns its Camera if missing, makes sure a CharacterController exists.
-///  2. Enables the LocomotionSystem (adds one if missing) and points it at the XR Origin.
-///  3. Gives the HMD TrackedPoseDriver and both ActionBasedControllers real Input System bindings
-///     (they were serialized with EMPTY bindings, so XRI never received any input).
-///  4. Creates ONE ActionBasedContinuousMoveProvider (left thumbstick / Vive trackpad, strafe on,
-///     gravity on, head-relative via the camera) + CharacterControllerDriver, plus snap turn and
-///     continuous turn providers on the RIGHT stick / trackpad.
-///  5. Disables every XRI TeleportationProvider / TeleportationArea / TeleportationAnchor and the old
-///     per-stage Locomotion_Pest / Locomotion_Menace / Locomotion_Titan objects (disabled, not deleted).
-///
-/// All bindings are built in code so no .inputactions asset has to be assigned in the Inspector.
+/// At runtime (Awake, before other scripts' Start) it:
+///  1. Finds the XR Origin, assigns its Camera if missing, adds a CharacterController if missing.
+///  2. Enables the LocomotionSystem (adds one if missing).
+///  3. Gives the HMD TrackedPoseDriver and both ActionBasedControllers real Input System bindings.
+///  4. MOVE: left trackpad (Vive wand) / left thumbstick (Quest, Index),
+///     head-relative, strafe on, gravity on (ActionBasedContinuousMoveProvider + CharacterControllerDriver).
+///  5. TURN: right trackpad / right thumbstick (snap turn, or smooth turn from a growth stage on).
+///  6. TELEPORT: trigger on either hand -> VRTriggerTeleporter (arc + reticle, release to teleport onto any
+///     upward-facing collider, e.g. the city ground or rooftops).
+///     (Without a headset, the existing DesktopLocomotion script still gives WASD + mouse look.)
+///  7. Disables the XRI teleport components, the old Locomotion_Pest/Menace/Titan objects and the SteamVR
+///     Interaction System teleport components (TeleportArea etc.). Nothing is deleted.
 /// </summary>
 [DefaultExecutionOrder(-100)]
 [DisallowMultipleComponent]
@@ -33,26 +33,45 @@ public class VRLocomotionSetup : MonoBehaviour
     public float moveSpeed = 3f;
     public bool enableStrafe = true;
     public bool useGravity = true;
-    [Tooltip("Left stick/trackpad moves. Turn this off to move with the right hand instead.")]
+    [Tooltip("Left trackpad/stick moves. Turn this off to move with the right hand instead.")]
     public bool moveWithLeftHand = true;
-    [Tooltip("Also allow the right stick to move (then it can no longer turn).")]
+    [Tooltip("Also allow the right trackpad/stick to move (then it can no longer turn).")]
     public bool moveWithRightHand = false;
-    [Tooltip("Ignore tiny stick/trackpad values.")]
+    [Tooltip("Ignore tiny trackpad/stick values when moving.")]
     [Range(0f, 0.5f)] public float stickDeadzone = 0.15f;
 
     [Header("Turning (on the other hand)")]
     public bool useContinuousTurn = false;
     public float snapTurnAmount = 45f;
     public float continuousTurnSpeed = 90f;
+    [Tooltip("The thumb must be this far from the trackpad centre before it turns (a Vive thumb resting on the pad will not spin you).")]
+    [Range(0f, 0.9f)] public float turnDeadzone = 0.5f;
 
-    [Header("Teleport")]
+    [Header("Teleport (trigger)")]
+    [Tooltip("Disables the old XRI TeleportationProvider / TeleportationArea / TeleportationAnchor components (the trigger teleporter below replaces them).")]
     public bool disableTeleportation = true;
+    [Tooltip("Pull the trigger to aim an arc, release to teleport.")]
+    public bool enableTriggerTeleport = true;
+    public bool teleportWithLeftHand = true;
+    public bool teleportWithRightHand = true;
+    [Tooltip("Arc launch speed at rig scale 1 (about 10 = 10-12 m range). Range also grows with the rig's scale.")]
+    public float teleportArcVelocity = 10f;
+    [Tooltip("Steepest ground you can teleport onto, in degrees.")]
+    [Range(0f, 89f)] public float teleportMaxSlope = 40f;
+
+    [Header("Conflicts")]
+    [Tooltip("Disable SteamVR Interaction System teleport components (Teleport/TeleportArea/TeleportPoint) in the scene.")]
+    public bool disableSteamVRComponents = true;
 
     public ActionBasedContinuousMoveProvider MoveProvider { get; private set; }
     public ActionBasedSnapTurnProvider SnapTurnProvider { get; private set; }
     public ActionBasedContinuousTurnProvider ContinuousTurnProvider { get; private set; }
+    public VRTriggerTeleporter LeftTeleporter { get; private set; }
+    public VRTriggerTeleporter RightTeleporter { get; private set; }
 
     const string k_ProviderObjectName = "Locomotion_Continuous (VRLocomotionSetup)";
+
+    float m_TeleportRangeMultiplier = 1f;
 
     // Auto-create the component if someone forgets to put it in the scene.
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -96,8 +115,10 @@ public class VRLocomotionSetup : MonoBehaviour
         system.xrOrigin = xrOrigin;
         system.enabled = true;
 
-        // --- Retire the old per-stage / teleport locomotion ---------------------------------------------
+        // --- Retire conflicting locomotion --------------------------------------------------------------
         DisableLegacyLocomotion(originGO.transform);
+        if (disableSteamVRComponents)
+            DisableSteamVRComponents();
 
         // --- Input: HMD + controllers -----------------------------------------------------------------
         ConfigureHmdTracking();
@@ -105,6 +126,7 @@ public class VRLocomotionSetup : MonoBehaviour
 
         // --- Providers --------------------------------------------------------------------------------
         BuildProviders(originGO.transform, system);
+        BuildTeleporters(originGO.transform);
     }
 
     // ------------------------------------------------------------------------------------------------
@@ -123,6 +145,25 @@ public class VRLocomotionSetup : MonoBehaviour
 
         foreach (var p in FindObjectsOfType<TeleportationProvider>(true)) p.enabled = false;
         foreach (var a in FindObjectsOfType<BaseTeleportationInteractable>(true)) a.enabled = false;
+    }
+
+    // SteamVR Interaction System teleport components (Teleport, TeleportArea, TeleportPoint, ...). The scene's two
+    // TeleportArea objects throw a NullReferenceException in Start because there is no SteamVR Teleporting prefab.
+    // Only these components are disabled (objects, meshes and colliders stay, so they are still teleport targets).
+    // Matched by name, so this compiles even if the SteamVR folder is deleted later.
+    static void DisableSteamVRComponents()
+    {
+        int count = 0;
+        foreach (var mb in FindObjectsOfType<MonoBehaviour>(true))
+        {
+            if (mb == null) continue;
+            var type = mb.GetType();
+            if (type.Namespace != "Valve.VR.InteractionSystem" || !type.Name.StartsWith("Teleport")) continue;
+            mb.enabled = false;
+            count++;
+        }
+        if (count > 0)
+            Debug.Log($"[VRLocomotionSetup] Disabled {count} SteamVR Interaction System teleport component(s); trigger teleport uses VRTriggerTeleporter.");
     }
 
     void ConfigureHmdTracking()
@@ -197,7 +238,7 @@ public class VRLocomotionSetup : MonoBehaviour
         go.SetActive(false);                       // keep Awake/OnEnable from running until fully configured
         go.transform.SetParent(origin, false);
 
-        // ----- Move: left thumbstick (Quest) / left trackpad (Vive wand) -----
+        // ----- Move: left trackpad (Vive wand) / left thumbstick (Quest, Index) -----
         var move = go.AddComponent<ActionBasedContinuousMoveProvider>();
         move.system = system;
         move.moveSpeed = moveSpeed;
@@ -206,32 +247,60 @@ public class VRLocomotionSetup : MonoBehaviour
         move.useGravity = useGravity;
         move.gravityApplicationMode = ContinuousMoveProviderBase.GravityApplicationMode.AttemptingMove;
         move.forwardSource = xrCamera != null ? xrCamera.transform : null;   // head-relative
-        move.leftHandMoveAction = moveWithLeftHand ? Stick("Left Hand Move", "LeftHand") : Empty("Left Hand Move");
-        move.rightHandMoveAction = moveWithRightHand ? Stick("Right Hand Move", "RightHand") : Empty("Right Hand Move");
+
+        move.leftHandMoveAction = moveWithLeftHand ? Stick("Left Hand Move", "LeftHand", stickDeadzone) : Empty("Left Hand Move");
+        move.rightHandMoveAction = moveWithRightHand ? Stick("Right Hand Move", "RightHand", stickDeadzone) : Empty("Right Hand Move");
         MoveProvider = move;
 
         // Resizes the CharacterController capsule to the player's real height before every move.
-        go.AddComponent<CharacterControllerDriver>();   // finds the move provider on this GameObject in Awake
+        go.AddComponent<CharacterControllerDriver>();   // finds the move provider on this GameObject
 
-        // ----- Turn on the other hand -----
+        // ----- Turn on the other hand (bigger dead zone so a resting Vive thumb does not turn you) -----
         var snap = go.AddComponent<ActionBasedSnapTurnProvider>();
         snap.system = system;
         snap.turnAmount = snapTurnAmount;
         snap.enableTurnLeftRight = true;
         snap.enableTurnAround = false;
-        snap.leftHandSnapTurnAction = moveWithLeftHand ? Empty("Left Hand Snap Turn") : Stick("Left Hand Snap Turn", "LeftHand");
-        snap.rightHandSnapTurnAction = moveWithRightHand ? Empty("Right Hand Snap Turn") : Stick("Right Hand Snap Turn", "RightHand");
+        snap.leftHandSnapTurnAction = moveWithLeftHand ? Empty("Left Hand Snap Turn") : Stick("Left Hand Snap Turn", "LeftHand", turnDeadzone);
+        snap.rightHandSnapTurnAction = moveWithRightHand ? Empty("Right Hand Snap Turn") : Stick("Right Hand Snap Turn", "RightHand", turnDeadzone);
         SnapTurnProvider = snap;
 
         var cont = go.AddComponent<ActionBasedContinuousTurnProvider>();
         cont.system = system;
         cont.turnSpeed = continuousTurnSpeed;
-        cont.leftHandTurnAction = moveWithLeftHand ? Empty("Left Hand Turn") : Stick("Left Hand Turn", "LeftHand");
-        cont.rightHandTurnAction = moveWithRightHand ? Empty("Right Hand Turn") : Stick("Right Hand Turn", "RightHand");
+        cont.leftHandTurnAction = moveWithLeftHand ? Empty("Left Hand Turn") : Stick("Left Hand Turn", "LeftHand", turnDeadzone);
+        cont.rightHandTurnAction = moveWithRightHand ? Empty("Right Hand Turn") : Stick("Right Hand Turn", "RightHand", turnDeadzone);
         ContinuousTurnProvider = cont;
 
         SetContinuousTurn(useContinuousTurn);
         go.SetActive(true);
+    }
+
+    void BuildTeleporters(Transform origin)
+    {
+        if (!enableTriggerTeleport)
+            return;
+
+        foreach (var c in origin.GetComponentsInChildren<ActionBasedController>(true))
+        {
+            string hand = GuessHand(c.transform);
+            if (hand == null) continue;
+            bool left = hand == "LeftHand";
+            if (left && !teleportWithLeftHand) continue;
+            if (!left && !teleportWithRightHand) continue;
+
+            var tp = c.GetComponent<VRTriggerTeleporter>();
+            if (tp == null) tp = c.gameObject.AddComponent<VRTriggerTeleporter>();
+            tp.arcVelocity = teleportArcVelocity;
+            tp.maxSlope = teleportMaxSlope;
+            tp.rangeMultiplier = m_TeleportRangeMultiplier;
+            tp.Initialize(left ? VRTriggerTeleporter.Hand.Left : VRTriggerTeleporter.Hand.Right, xrOrigin, xrCamera);
+
+            if (left) LeftTeleporter = tp; else RightTeleporter = tp;
+        }
+
+        if (LeftTeleporter == null && RightTeleporter == null)
+            Debug.LogWarning("[VRLocomotionSetup] No Left/Right ActionBasedController found under the XR Origin, so trigger teleport is not available.", this);
     }
 
     // ------------------------------------------------------------------------------------------------
@@ -250,20 +319,27 @@ public class VRLocomotionSetup : MonoBehaviour
         if (ContinuousTurnProvider != null) ContinuousTurnProvider.enabled = continuous;
     }
 
+    /// <summary>Extra teleport range on top of the rig-scale growth (1 = size only).</summary>
+    public void SetTeleportRangeMultiplier(float multiplier)
+    {
+        m_TeleportRangeMultiplier = Mathf.Max(0.01f, multiplier);
+        if (LeftTeleporter != null) LeftTeleporter.rangeMultiplier = m_TeleportRangeMultiplier;
+        if (RightTeleporter != null) RightTeleporter.rangeMultiplier = m_TeleportRangeMultiplier;
+    }
+
     // ------------------------------------------------------------------------------------------------
     // Input helpers
     // ------------------------------------------------------------------------------------------------
-    InputActionProperty Stick(string name, string hand)
+    static InputActionProperty Stick(string name, string hand, float deadzone)
     {
         string h = "{" + hand + "}";
-        string proc = $"stickDeadzone(min={stickDeadzone.ToString(System.Globalization.CultureInfo.InvariantCulture)},max=0.95)";
+        string proc = "stickDeadzone(min=" + deadzone.ToString(System.Globalization.CultureInfo.InvariantCulture) + ",max=0.95)";
         return Act(name, InputActionType.Value, "Vector2", proc,
-            "<XRController>" + h + "/{Primary2DAxis}",      // Quest thumbstick, Vive trackpad via generic XR layout
-            "<OculusTouchController>" + h + "/thumbstick",  // Quest 2 (Oculus loader)
-            "<ViveController>" + h + "/trackpad",           // Vive wand (OpenVR layout)
-            "<HTCViveController>" + h + "/trackpad",        // Vive wand (OpenXR HTC Vive profile)
-            "<WMRSpatialController>" + h + "/joystick",
-            "<XRController>" + h + "/thumbstick",
+            "<XRController>" + h + "/{Primary2DAxis}",      // generic: Vive trackpad, Quest/Index thumbstick
+            "<ViveController>" + h + "/trackpad",           // Vive wand (OpenXR HTC Vive profile layout)
+            "<OculusTouchController>" + h + "/thumbstick",  // Quest 2
+            "<ValveIndexController>" + h + "/thumbstick",   // Index knuckles
+            "<XRController>" + h + "/thumbstick",           // OpenVR generic names
             "<XRController>" + h + "/trackpad");
     }
 

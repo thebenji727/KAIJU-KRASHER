@@ -4,12 +4,13 @@ using UnityEngine.Events;
 /// <summary>
 /// Applies kaiju growth-stage changes to VR locomotion.
 ///
-/// Movement is now ALWAYS continuous thumbstick/trackpad movement (see VRLocomotionSetup) - this
-/// script no longer switches to teleportation. Per stage it only tweaks:
+/// Locomotion is always: trackpad/thumbstick continuous move + trigger teleport (see VRLocomotionSetup and
+/// VRTriggerTeleporter). This script no longer swaps locomotion objects. Per stage it only tweaks:
 ///  - move speed   : baseMoveSpeed * speedMultiplierPerStage^stage
 ///                   (XRI already multiplies move speed by the rig's scale, and KaijuGrowth scales the rig,
 ///                    so keep speedMultiplierPerStage at 1 unless you want extra speed on top of the size gain)
 ///  - turn style   : snap turn below continuousTurnFromStage, smooth turn from that stage up (the old "Titan" behaviour)
+///  - teleport     : optional extra range per stage (teleportRangeMultiplierPerStage^stage)
 /// </summary>
 public class KaijuLocomotionManager : MonoBehaviour
 {
@@ -27,6 +28,10 @@ public class KaijuLocomotionManager : MonoBehaviour
     public float baseMoveSpeed = 3f;
     [Tooltip("Extra multiplier per stage ON TOP of the rig-scale speed-up XRI already applies. 1 = size only.")]
     public float speedMultiplierPerStage = 1f;
+
+    [Header("Teleport")]
+    [Tooltip("Extra teleport range per stage ON TOP of the rig-scale growth (the arc already reaches further as the kaiju grows). 1 = size only.")]
+    public float teleportRangeMultiplierPerStage = 1f;
 
     [Header("Turning")]
     [Tooltip("Stage at which snap turn is replaced by smooth turning. Set above maxStage to always snap turn.")]
@@ -83,6 +88,7 @@ public class KaijuLocomotionManager : MonoBehaviour
         {
             locomotionSetup.SetMoveSpeed(baseMoveSpeed * Mathf.Pow(speedMultiplierPerStage, stage));
             locomotionSetup.SetContinuousTurn(stage >= continuousTurnFromStage);
+            locomotionSetup.SetTeleportRangeMultiplier(Mathf.Pow(teleportRangeMultiplierPerStage, stage));
         }
 
         onLocomotionStageChanged?.Invoke(stage);
