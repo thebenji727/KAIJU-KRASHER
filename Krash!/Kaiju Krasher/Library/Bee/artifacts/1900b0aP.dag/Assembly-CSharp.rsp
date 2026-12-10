@@ -345,6 +345,7 @@
 "Assets/Scripts/KaijuGrowth.cs"
 "Assets/Scripts/KaijuLocomotionManager.cs"
 "Assets/Scripts/KaijuSizeLimiter.cs"
+"Assets/Scripts/ViveEmergencyMove.cs"
 "Assets/Scripts/VRLocomotionSetup.cs"
 "Assets/Unity.VisualScripting.Generated/VisualScripting.Core/AotStubs.cs"
 -langversion:9.0

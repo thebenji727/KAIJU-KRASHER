@@ -1,11 +1,12 @@
 using UnityEngine;
-using Unity.XR.CoreUtils;                     // XROrigin lives here in XRI 2.6
+using Unity.XR.CoreUtils;
 using UnityEngine.XR.Interaction.Toolkit;
+using System.Collections.Generic;
 
 /// <summary>
-/// Drop this on the XR Origin / PlayerRig GameObject.
-/// Switches locomotion to continuous movement via controller thumbstick / trackpad
-/// and disables teleport. Uses XRI 2.6 Device-based providers (no Input Actions asset required).
+/// Continuous movement on Vive trackpad that requires a firm press.
+/// Turning is done by physically rotating your body/head.
+/// Drop on PlayerRig. XRI 2.6 Device-based.
 /// </summary>
 public class VRLocomotionSetup : MonoBehaviour
 {
@@ -14,13 +15,10 @@ public class VRLocomotionSetup : MonoBehaviour
     [SerializeField] bool enableStrafe = true;
     [SerializeField] bool useGravity = true;
 
-    [Header("Turning")]
-    [SerializeField] bool useContinuousTurn = false;
-    [SerializeField] float continuousTurnSpeed = 90f;
-    [SerializeField] float snapTurnAmount = 45f;
-
-    [Header("Debug")]
-    [SerializeField] bool disableTeleportOnStart = true;
+    [Header("Press Sensitivity")]
+    [Tooltip("Higher = must push harder toward the edge of the trackpad. 0.5–0.7 recommended.")]
+    [Range(0f, 0.9f)]
+    [SerializeField] float deadzoneMin = 0.55f;
 
     XROrigin xrOrigin;
     LocomotionSystem locomotionSystem;
@@ -32,11 +30,11 @@ public class VRLocomotionSetup : MonoBehaviour
         xrOrigin = GetComponent<XROrigin>();
         if (xrOrigin == null)
         {
-            Debug.LogError("[VRLocomotionSetup] No XROrigin found on this GameObject. Add the script to PlayerRig.", this);
+            Debug.LogError("[VRLocomotionSetup] No XROrigin on this object.");
             return;
         }
 
-        // Ensure camera is assigned
+        // Force camera assignment if missing
         headCamera = xrOrigin.Camera;
         if (headCamera == null)
         {
@@ -45,35 +43,33 @@ public class VRLocomotionSetup : MonoBehaviour
                 xrOrigin.Camera = headCamera;
         }
 
-        // CharacterController for collision / gravity
         characterController = GetComponent<CharacterController>();
         if (characterController == null)
             characterController = gameObject.AddComponent<CharacterController>();
 
-        characterController.height = 1.6f;
-        characterController.radius = 0.25f;
-        characterController.center = new Vector3(0f, 0.8f, 0f);
+        characterController.height = 1.8f;
+        characterController.radius = 0.3f;
+        characterController.center = new Vector3(0f, 0.9f, 0f);
+        characterController.skinWidth = 0.08f;
 
-        // Locomotion System
         locomotionSystem = GetComponent<LocomotionSystem>();
         if (locomotionSystem == null)
             locomotionSystem = gameObject.AddComponent<LocomotionSystem>();
 
         locomotionSystem.enabled = true;
-        if (locomotionSystem.xrOrigin == null)
-            locomotionSystem.xrOrigin = xrOrigin;
+        locomotionSystem.xrOrigin = xrOrigin;
 
         SetupContinuousMove();
-        SetupTurn();
+        DisableAllTurnProviders();
+        DisableOldLocomotionObjects();
 
-        if (disableTeleportOnStart)
-            DisableTeleport();
+        Debug.Log("[VRLocomotionSetup] Ready — firm press on trackpad to move, turn by rotating your body.");
     }
 
     void SetupContinuousMove()
     {
         foreach (var p in GetComponents<DeviceBasedContinuousMoveProvider>())
-            p.enabled = false;
+            Destroy(p);
 
         var move = gameObject.AddComponent<DeviceBasedContinuousMoveProvider>();
         move.system = locomotionSystem;
@@ -81,63 +77,45 @@ public class VRLocomotionSetup : MonoBehaviour
         move.enableStrafe = enableStrafe;
         move.enableFly = false;
         move.useGravity = useGravity;
-        move.gravityApplicationMode = ContinuousMoveProviderBase.GravityApplicationMode.Immediately;
+        move.gravityApplicationMode = ContinuousMoveProviderBase.GravityApplicationMode.AttemptingMove;
         move.forwardSource = headCamera != null ? headCamera.transform : transform;
-
-        // Primary 2D Axis = thumbstick / trackpad
         move.inputBinding = DeviceBasedContinuousMoveProvider.InputAxes.Primary2DAxis;
+        move.deadzoneMin = deadzoneMin;
+        move.deadzoneMax = 0.95f;
+        move.controllers = FindControllers();
         move.enabled = true;
-
-        Debug.Log("[VRLocomotionSetup] Continuous move enabled (Primary 2D Axis).", this);
     }
 
-    void SetupTurn()
+    void DisableAllTurnProviders()
     {
-        foreach (var p in GetComponents<DeviceBasedSnapTurnProvider>())
-            p.enabled = false;
-        foreach (var p in GetComponents<DeviceBasedContinuousTurnProvider>())
-            p.enabled = false;
-
-        if (useContinuousTurn)
-        {
-            var turn = gameObject.AddComponent<DeviceBasedContinuousTurnProvider>();
-            turn.system = locomotionSystem;
-            turn.turnSpeed = continuousTurnSpeed;
-            turn.inputBinding = DeviceBasedContinuousTurnProvider.InputAxes.Primary2DAxis;
-            turn.enabled = true;
-            Debug.Log("[VRLocomotionSetup] Continuous turn enabled.", this);
-        }
-        else
-        {
-            var snap = gameObject.AddComponent<DeviceBasedSnapTurnProvider>();
-            snap.system = locomotionSystem;
-            snap.turnAmount = snapTurnAmount;
-            snap.enableTurnLeftRight = true;
-            snap.enableTurnAround = false;
-            snap.turnUsage = DeviceBasedSnapTurnProvider.InputAxes.Primary2DAxis;
-            snap.enabled = true;
-            Debug.Log("[VRLocomotionSetup] Snap turn enabled.", this);
-        }
+        foreach (var p in GetComponents<DeviceBasedSnapTurnProvider>()) Destroy(p);
+        foreach (var p in GetComponents<DeviceBasedContinuousTurnProvider>()) Destroy(p);
+        foreach (var p in GetComponents<ActionBasedSnapTurnProvider>()) p.enabled = false;
+        foreach (var p in GetComponents<ActionBasedContinuousTurnProvider>()) p.enabled = false;
     }
 
-    void DisableTeleport()
+    void DisableOldLocomotionObjects()
     {
-        var teleports = GetComponentsInChildren<TeleportationProvider>(true);
-        foreach (var t in teleports)
+        string[] names = { "Locomotion_Pest", "Locomotion_Menace", "Locomotion_Titan" };
+        foreach (string n in names)
         {
+            var obj = GameObject.Find(n);
+            if (obj != null) obj.SetActive(false);
+        }
+
+        foreach (var t in GetComponentsInChildren<TeleportationProvider>(true))
             t.enabled = false;
-            Debug.Log($"[VRLocomotionSetup] Disabled TeleportationProvider on {t.gameObject.name}", t);
-        }
+    }
 
-        string[] oldNames = { "Locomotion_Pest", "Locomotion_Menace", "Locomotion_Titan" };
-        foreach (string name in oldNames)
+    List<XRBaseController> FindControllers()
+    {
+        var list = new List<XRBaseController>();
+        foreach (var c in GetComponentsInChildren<XRBaseController>(true))
         {
-            var obj = GameObject.Find(name);
-            if (obj != null)
-            {
-                obj.SetActive(false);
-                Debug.Log($"[VRLocomotionSetup] Deactivated {name}", obj);
-            }
+            string n = c.gameObject.name.ToLower();
+            if (n.Contains("left") || n.Contains("right"))
+                list.Add(c);
         }
+        return list;
     }
 }
