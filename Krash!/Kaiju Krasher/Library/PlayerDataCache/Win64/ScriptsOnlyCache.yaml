@@ -3,9 +3,13 @@ ScriptsOnlyBuild:
     Assembly-CSharp.dll:
     - CityGenerator
     - DesktopLocomotion
+    - GameReset
+    - GrowthUI
     - KaijuCollisionGrowth
     - KaijuGrowth
     - KaijuLocomotionManager
+    - KaijuSizeLimiter
+    - VRLocomotionSetup
     SteamVR:
     - Valve.VR.SteamVR_Behaviour_Skeleton
     - Valve.VR.SteamVR_ExternalCamera
@@ -55,6 +59,12 @@ ScriptsOnlyBuild:
     - TMPro.TMP_Settings
     - TMPro.TMP_SpriteAsset
     - TMPro.TMP_StyleSheet
+    Unity.TextMeshPro.dll:
+    - TMPro.TMP_FontAsset
+    - TMPro.TMP_Settings
+    - TMPro.TMP_SpriteAsset
+    - TMPro.TMP_StyleSheet
+    - TMPro.TextMeshProUGUI
     Unity.XR.CoreUtils.dll:
     - Unity.XR.CoreUtils.XROrigin
     Unity.XR.Interaction.Toolkit:
@@ -141,6 +151,7 @@ ScriptsOnlyBuild:
     UnityEngine.UI.dll:
     - UnityEngine.EventSystems.EventSystem
     - UnityEngine.EventSystems.StandaloneInputModule
+    - UnityEngine.UI.Button
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.ContentSizeFitter
     - UnityEngine.UI.GraphicRaycaster
@@ -185,6 +196,7 @@ ScriptsOnlyBuild:
     - TMPro.TMP_SpriteCharacter
     - TMPro.TMP_SpriteGlyph
     - TMPro.TMP_Style
+    - TMPro.VertexGradient
     Unity.XR.Interaction.Toolkit:
     - UnityEngine.XR.Interaction.Toolkit.HoverEnterEvent
     - UnityEngine.XR.Interaction.Toolkit.HoverExitEvent
@@ -204,7 +216,9 @@ ScriptsOnlyBuild:
     - UnityEngine.XR.Simulation.SimulationRenderSettings
     - UnityEngine.XR.Simulation.TrackedImageDiscoveryParams
     UnityEngine.CoreModule:
+    - UnityEngine.Events.ArgumentCache
     - UnityEngine.Events.PersistentCallGroup
+    - UnityEngine.Events.PersistentListenerMode
     - UnityEngine.Events.UnityEvent
     - UnityEngine.Events.UnityEvent`1[System.Int32]
     - UnityEngine.Pose
@@ -215,9 +229,17 @@ ScriptsOnlyBuild:
     - UnityEngine.TextCore.GlyphMetrics
     - UnityEngine.TextCore.GlyphRect
     UnityEngine.UI:
+    - UnityEngine.UI.AnimationTriggers
+    - UnityEngine.UI.Button/ButtonClickedEvent
+    - UnityEngine.UI.ColorBlock
     - UnityEngine.UI.FontData
     - UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
-  methodsToPreserve: []
+    - UnityEngine.UI.Navigation
+    - UnityEngine.UI.SpriteState
+  methodsToPreserve:
+  - assembly: Assembly-CSharp
+    fullTypeName: GameReset
+    methodName: ResetLevel
   sceneClasses:
     Assets/Scenes/SampleScene.unity:
     - Class: 1
@@ -271,145 +293,157 @@ ScriptsOnlyBuild:
     - Class: 111
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 16800}
+      Script: {instanceID: 16766}
     - Class: 114
-      Script: {instanceID: 16844}
+      Script: {instanceID: 16802}
     - Class: 114
-      Script: {instanceID: 17060}
+      Script: {instanceID: 16846}
     - Class: 114
-      Script: {instanceID: 17064}
+      Script: {instanceID: 17062}
     - Class: 114
-      Script: {instanceID: 18202}
+      Script: {instanceID: 17066}
     - Class: 114
-      Script: {instanceID: 18404}
+      Script: {instanceID: 18204}
     - Class: 114
-      Script: {instanceID: 18580}
+      Script: {instanceID: 18242}
     - Class: 114
-      Script: {instanceID: 18762}
+      Script: {instanceID: 18406}
     - Class: 114
-      Script: {instanceID: 18824}
+      Script: {instanceID: 18582}
     - Class: 114
-      Script: {instanceID: 18844}
+      Script: {instanceID: 18764}
     - Class: 114
-      Script: {instanceID: 19090}
+      Script: {instanceID: 18826}
     - Class: 114
-      Script: {instanceID: 19286}
+      Script: {instanceID: 18846}
     - Class: 114
-      Script: {instanceID: 19344}
+      Script: {instanceID: 19092}
     - Class: 114
-      Script: {instanceID: 19710}
+      Script: {instanceID: 19288}
     - Class: 114
-      Script: {instanceID: 19944}
+      Script: {instanceID: 19346}
     - Class: 114
-      Script: {instanceID: 20144}
+      Script: {instanceID: 19712}
+    - Class: 114
+      Script: {instanceID: 19946}
     - Class: 114
       Script: {instanceID: 20146}
     - Class: 114
-      Script: {instanceID: 20334}
+      Script: {instanceID: 20148}
     - Class: 114
-      Script: {instanceID: 20348}
+      Script: {instanceID: 20338}
     - Class: 114
-      Script: {instanceID: 20390}
+      Script: {instanceID: 20352}
     - Class: 114
-      Script: {instanceID: 20618}
+      Script: {instanceID: 20394}
     - Class: 114
-      Script: {instanceID: 20680}
+      Script: {instanceID: 20622}
     - Class: 114
-      Script: {instanceID: 20870}
+      Script: {instanceID: 20632}
     - Class: 114
-      Script: {instanceID: 21030}
+      Script: {instanceID: 20684}
     - Class: 114
-      Script: {instanceID: 21244}
+      Script: {instanceID: 20774}
     - Class: 114
-      Script: {instanceID: 21400}
+      Script: {instanceID: 20876}
     - Class: 114
-      Script: {instanceID: 21452}
+      Script: {instanceID: 21036}
     - Class: 114
-      Script: {instanceID: 21460}
+      Script: {instanceID: 21250}
     - Class: 114
-      Script: {instanceID: 21648}
+      Script: {instanceID: 21406}
     - Class: 114
-      Script: {instanceID: 21834}
+      Script: {instanceID: 21458}
     - Class: 114
-      Script: {instanceID: 21836}
+      Script: {instanceID: 21466}
     - Class: 114
-      Script: {instanceID: 22148}
+      Script: {instanceID: 21654}
     - Class: 114
-      Script: {instanceID: 22266}
+      Script: {instanceID: 21840}
     - Class: 114
-      Script: {instanceID: 22696}
+      Script: {instanceID: 21842}
     - Class: 114
-      Script: {instanceID: 22724}
+      Script: {instanceID: 22154}
     - Class: 114
-      Script: {instanceID: 22868}
+      Script: {instanceID: 22272}
     - Class: 114
-      Script: {instanceID: 23016}
+      Script: {instanceID: 22702}
     - Class: 114
-      Script: {instanceID: 23128}
+      Script: {instanceID: 22730}
+    - Class: 114
+      Script: {instanceID: 22874}
+    - Class: 114
+      Script: {instanceID: 23022}
     - Class: 114
       Script: {instanceID: 23134}
     - Class: 114
-      Script: {instanceID: 23512}
+      Script: {instanceID: 23140}
     - Class: 114
-      Script: {instanceID: 23596}
+      Script: {instanceID: 23518}
     - Class: 114
-      Script: {instanceID: 23682}
+      Script: {instanceID: 23582}
     - Class: 114
-      Script: {instanceID: 24152}
+      Script: {instanceID: 23604}
     - Class: 114
-      Script: {instanceID: 24272}
+      Script: {instanceID: 23690}
     - Class: 114
-      Script: {instanceID: 24428}
+      Script: {instanceID: 24160}
     - Class: 114
-      Script: {instanceID: 24558}
+      Script: {instanceID: 24280}
     - Class: 114
-      Script: {instanceID: 24572}
+      Script: {instanceID: 24436}
     - Class: 114
-      Script: {instanceID: 24592}
+      Script: {instanceID: 24566}
     - Class: 114
-      Script: {instanceID: 24608}
+      Script: {instanceID: 24580}
     - Class: 114
-      Script: {instanceID: 24612}
+      Script: {instanceID: 24600}
     - Class: 114
-      Script: {instanceID: 24716}
+      Script: {instanceID: 24616}
     - Class: 114
-      Script: {instanceID: 24960}
+      Script: {instanceID: 24620}
     - Class: 114
-      Script: {instanceID: 25006}
+      Script: {instanceID: 24724}
     - Class: 114
-      Script: {instanceID: 25120}
+      Script: {instanceID: 24968}
     - Class: 114
-      Script: {instanceID: 25234}
+      Script: {instanceID: 25014}
     - Class: 114
-      Script: {instanceID: 25338}
+      Script: {instanceID: 25128}
     - Class: 114
-      Script: {instanceID: 25444}
+      Script: {instanceID: 25242}
     - Class: 114
-      Script: {instanceID: 25502}
+      Script: {instanceID: 25346}
     - Class: 114
-      Script: {instanceID: 25774}
+      Script: {instanceID: 25452}
     - Class: 114
-      Script: {instanceID: 26026}
+      Script: {instanceID: 25510}
     - Class: 114
-      Script: {instanceID: 26028}
+      Script: {instanceID: 25782}
     - Class: 114
-      Script: {instanceID: 26062}
+      Script: {instanceID: 26034}
     - Class: 114
-      Script: {instanceID: 26200}
+      Script: {instanceID: 26036}
     - Class: 114
-      Script: {instanceID: 26584}
+      Script: {instanceID: 26070}
     - Class: 114
-      Script: {instanceID: 26720}
+      Script: {instanceID: 26208}
     - Class: 114
-      Script: {instanceID: 26892}
+      Script: {instanceID: 26450}
     - Class: 114
-      Script: {instanceID: 27250}
+      Script: {instanceID: 26594}
     - Class: 114
-      Script: {instanceID: 27344}
+      Script: {instanceID: 26730}
     - Class: 114
-      Script: {instanceID: 27770}
+      Script: {instanceID: 26902}
     - Class: 114
-      Script: {instanceID: 28020}
+      Script: {instanceID: 27260}
+    - Class: 114
+      Script: {instanceID: 27354}
+    - Class: 114
+      Script: {instanceID: 27780}
+    - Class: 114
+      Script: {instanceID: 28030}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 120
@@ -441,6 +475,12 @@ ScriptsOnlyBuild:
     - Class: 224
       Script: {instanceID: 0}
   scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: c908dbc532b94bde434856bf2d195855
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: VRLocomotionSetup
   - hash:
       serializedVersion: 2
       Hash: 67f2e533bbfe68206e21fd8cf233561c
@@ -1163,7 +1203,7 @@ ScriptsOnlyBuild:
     className: GridLayoutGroup
   - hash:
       serializedVersion: 2
-      Hash: f5ee0e512625f86da3a23f7cf4c2847e
+      Hash: f0f1b15c454bdd2b90e8fe1d5fb95001
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: KaijuCollisionGrowth
@@ -1307,6 +1347,12 @@ ScriptsOnlyBuild:
     className: GroupTrack
   - hash:
       serializedVersion: 2
+      Hash: d2a6094645d5910c45f543b253000baa
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Destructible
+  - hash:
+      serializedVersion: 2
       Hash: bf0842d88681628b29beb00b5e2ab785
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1401,6 +1447,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.XR.Interaction.Toolkit
     namespaceName: UnityEngine.XR.Interaction.Toolkit
     className: XRPokeInteractor
+  - hash:
+      serializedVersion: 2
+      Hash: 2de3bf788ece0c1933c0129b6d3e2dfb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: GameReset
   - hash:
       serializedVersion: 2
       Hash: 5a514d919fdb5758ba0241b798ca1721
@@ -2129,6 +2181,12 @@ ScriptsOnlyBuild:
     className: HoverButton
   - hash:
       serializedVersion: 2
+      Hash: 6b1d10f1d70e7f5f0bfb9ef112cf04ef
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: GrowthUI
+  - hash:
+      serializedVersion: 2
       Hash: 1cf22615de25d74b17adafae884a81a0
     assemblyName: SteamVR
     namespaceName: Valve.VR
@@ -2489,7 +2547,7 @@ ScriptsOnlyBuild:
     className: SteamVR_Settings
   - hash:
       serializedVersion: 2
-      Hash: 848ce47bb8530693c0ffde60e5b53405
+      Hash: 95df08022bac3bce52812c60bd98a4df
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: CityGenerator
@@ -3023,6 +3081,12 @@ ScriptsOnlyBuild:
     className: ARTrackedObject
   - hash:
       serializedVersion: 2
+      Hash: b7743ad3b332e3d6e4078099454ca345
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: KaijuSizeLimiter
+  - hash:
+      serializedVersion: 2
       Hash: 46624fea8a4af2d9e344d87df99d29c4
     assemblyName: Unity.XR.ARFoundation.VisualScripting
     namespaceName: UnityEngine.XR.ARFoundation.VisualScripting
@@ -3509,7 +3573,7 @@ ScriptsOnlyBuild:
     className: SteamVR_Camera
   - hash:
       serializedVersion: 2
-      Hash: bec5b366a3d72d35fd8287f35efbde26
+      Hash: 73d10ddaabd0c3cae7e2b54a184632c7
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: KaijuGrowth
@@ -3636,5 +3700,4 @@ ScriptsOnlyBuild:
   platform: 19
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/ProjectBuild(VR)/Kaiju
-    Krasher.exe
+  playerPath: C:/GitHub/KAIJU-KRASHER/Krash!/Kaiju Krasher/Builds/Kaiju Krasher.exe

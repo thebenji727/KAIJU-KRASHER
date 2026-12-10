@@ -15,6 +15,10 @@ public class KaijuGrowth : MonoBehaviour
     public float scalePerStage = 0.6f;       // How much scale is ADDED each stage (linear)
     public bool invertScale = false;         // If true, scales the world down instead of the player up
 
+    [Header("Stage Cost")]
+    [Tooltip("Each stage costs more than the last. 1.6 = moderate, 2.0 = steep")]
+    public float stageCostMultiplier = 1.6f;
+
     [Header("Events")]
     public UnityEvent<int> onStageUp;        // Fires with the new stage number
     public UnityEvent onGrowthChanged;
@@ -58,9 +62,15 @@ public class KaijuGrowth : MonoBehaviour
         currentGrowth += amount;
         onGrowthChanged?.Invoke();
 
-        while (currentGrowth >= growthPerStage && currentStage < maxStage)
+        // Each stage costs more than the previous one
+        while (currentStage < maxStage)
         {
-            currentGrowth -= growthPerStage;
+            float costThisStage = growthPerStage * Mathf.Pow(stageCostMultiplier, currentStage);
+
+            if (currentGrowth < costThisStage)
+                break;
+
+            currentGrowth -= costThisStage;
             LevelUp();
         }
     }
@@ -106,7 +116,12 @@ public class KaijuGrowth : MonoBehaviour
     // Handy for UI or debugging
     public float GetStageProgress()
     {
-        return Mathf.Clamp01(currentGrowth / growthPerStage);
+        return Mathf.Clamp01(currentGrowth / GetCurrentStageCost());
+    }
+
+    public float GetCurrentStageCost()
+    {
+        return growthPerStage * Mathf.Pow(stageCostMultiplier, currentStage);
     }
 
     public float GetTotalHeightMultiplier()

@@ -5,6 +5,7 @@ public class KaijuCollisionGrowth : MonoBehaviour
     [Header("References")]
     public KaijuGrowth kaijuGrowth;
     public CharacterController characterController;
+    public KaijuSizeLimiter sizeLimiter;
 
     [Header("Growth Amounts")]
     public float propGrowth = 10f;
@@ -16,6 +17,8 @@ public class KaijuCollisionGrowth : MonoBehaviour
     public float radiusPerStage = 0.8f;
     public float radiusPadding = 1f;
     public LayerMask consumableLayers = ~0;
+    [Tooltip("How often to check for collisions (lower = better performance)")]
+    public float checkInterval = 0.08f;
 
     [Header("Ignore")]
     public string[] ignoreTags = { "Ground", "Player" };
@@ -25,6 +28,7 @@ public class KaijuCollisionGrowth : MonoBehaviour
     public float minTimeBetweenHits = 0.04f;
 
     private float lastHitTime;
+    private float nextCheckTime;
 
     void Start()
     {
@@ -33,6 +37,9 @@ public class KaijuCollisionGrowth : MonoBehaviour
 
         if (characterController == null)
             characterController = GetComponent<CharacterController>();
+
+        if (sizeLimiter == null)
+            sizeLimiter = FindObjectOfType<KaijuSizeLimiter>();
     }
 
     float CurrentDetectionRadius()
@@ -40,7 +47,6 @@ public class KaijuCollisionGrowth : MonoBehaviour
         if (kaijuGrowth == null)
             return baseDetectionRadius;
 
-        // Scale detection with the actual visual size so we eat things before the green collider hits them
         float visualScale = Mathf.Max(1f, kaijuGrowth.GetTotalHeightMultiplier());
         return (baseDetectionRadius + kaijuGrowth.currentStage * radiusPerStage) * (0.6f + visualScale * 0.15f);
     }
@@ -48,7 +54,10 @@ public class KaijuCollisionGrowth : MonoBehaviour
     void Update()
     {
         if (kaijuGrowth == null || characterController == null) return;
+        if (Time.time < nextCheckTime) return;
         if (Time.time - lastHitTime < minTimeBetweenHits) return;
+
+        nextCheckTime = Time.time + checkInterval;
 
         float radius = CurrentDetectionRadius() + radiusPadding;
 
@@ -91,8 +100,12 @@ public class KaijuCollisionGrowth : MonoBehaviour
 
         GameObject target = hit.gameObject;
 
-        // Ignore collision with EVERY collider on this object and its children
-        // so the Character Controller can't get stuck on any part of the building
+        if (sizeLimiter != null && !sizeLimiter.CanDestroy(target))
+        {
+            lastHitTime = Time.time;
+            return;
+        }
+
         Collider[] allColliders = target.GetComponentsInChildren<Collider>();
         foreach (Collider c in allColliders)
         {
@@ -112,6 +125,9 @@ public class KaijuCollisionGrowth : MonoBehaviour
 
     float GetGrowthAmount(GameObject target)
     {
+        if (target.CompareTag("Building"))
+            return buildingGrowth;
+
         string name = target.name.ToLower();
 
         if (name.Contains("building") || name.Contains("house") || name.Contains("tower") || name.Contains("eco"))

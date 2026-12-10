@@ -416,6 +416,8 @@
 "Assets/Scripts/KaijuCollisionGrowth.cs"
 "Assets/Scripts/KaijuGrowth.cs"
 "Assets/Scripts/KaijuLocomotionManager.cs"
+"Assets/Scripts/KaijuSizeLimiter.cs"
+"Assets/Scripts/VRLocomotionSetup.cs"
 -langversion:9.0
 /deterministic
 /optimize+

@@ -43,7 +43,7 @@ public class GrowthUI : MonoBehaviour
 
         int stage = kaijuGrowth.currentStage;
         int maxStage = kaijuGrowth.maxStage;
-        float remaining = kaijuGrowth.growthPerStage - kaijuGrowth.currentGrowth;
+        float remaining = kaijuGrowth.GetCurrentStageCost() - kaijuGrowth.currentGrowth;
 
         if (stageText != null)
             stageText.text = string.Format(stageFormat, stage, maxStage);
@@ -53,7 +53,7 @@ public class GrowthUI : MonoBehaviour
             if (stage >= maxStage)
                 nextStageText.text = "MAX STAGE";
             else
-                nextStageText.text = string.Format(nextStageFormat, Mathf.CeilToInt(remaining));
+                nextStageText.text = string.Format(nextStageFormat, Mathf.Max(0, Mathf.CeilToInt(remaining)));
         }
     }
 }
